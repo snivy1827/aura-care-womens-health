@@ -1,4 +1,6 @@
 # Logs
+.venv/
+evaluation/downloads/
 .aura-data/
 .wrangler/
 cloud-dist/
