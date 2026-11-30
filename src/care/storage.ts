@@ -1,7 +1,7 @@
 import type { CheckIn, SavedState } from "./types";
 import { validHospitalId } from "./directory.ts";
 import { validMeasurement } from "./measurements.ts";
-export const STORAGE_KEY = "aura-care-demo-v1";
+export const STORAGE_KEY = "aura-care-medicine-demo-v1";
 export const emptyState = (): SavedState => ({
   version: 1,
   checkins: [],

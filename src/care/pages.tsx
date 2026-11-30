@@ -35,6 +35,7 @@ import {
 } from "./types";
 import { SafetyContent, TrendChart } from "./ui";
 export type Page =
+  | "evaluation"
   | "home"
   | "checkin"
   | "measurements"
@@ -1064,7 +1065,7 @@ export function AboutPage({ lang, tour }: { lang: Lang; tour: () => void }) {
   return (
     <>
       <section className="panel about-hero">
-        <span className="tag muted">HEALTHCARE · STEM2CONNECT 2026</span>
+        <span className="tag muted">AI FOR MEDICINE 2026 · EVALUATED PROTOTYPE</span>
         <h2>
           {txt(
             lang,

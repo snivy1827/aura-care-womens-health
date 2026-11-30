@@ -7,6 +7,8 @@ import hashlib
 import importlib.metadata
 import json
 import platform
+import math
+import sys
 import urllib.request
 import warnings
 
@@ -101,5 +103,18 @@ result = {
     "annotationSymbols": symbols, "omitted": omitted, "windows": windows,
 }
 output = ROOT / "data" / "nsr2db-windows.json"
-output.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":"), allow_nan=False) + "\n", encoding="utf-8")
+if "--check" in sys.argv:
+    expected = json.loads(output.read_text(encoding="utf-8"))
+    assert expected["sourceManifest"] == result["sourceManifest"]
+    assert expected["omitted"] == result["omitted"]
+    assert len(expected["windows"]) == len(windows)
+    for actual, prior in zip(windows, expected["windows"]):
+        for field in ["id", "intervalsMs", "artifactIndices", "endTimesSeconds"]:
+            assert actual[field] == prior[field], (actual["id"], field)
+        for metric in ["meanBpm", "sdnnMs", "rmssdMs"]:
+            a, b = actual["reference"][metric], prior["reference"][metric]
+            assert (a is None and b is None) or (a is not None and b is not None and math.isclose(a, b, abs_tol=1e-9, rel_tol=1e-12)), (actual["id"], metric, a, b)
+    print("Reference regeneration matches every published interval and metric; existing files unchanged.", flush=True)
+else:
+    output.write_text(json.dumps(result, ensure_ascii=False, separators=(",", ":"), allow_nan=False) + "\n", encoding="utf-8")
 print(json.dumps({"records": len(records), "windows": len(windows), "omitted": omitted, "outputSha256": digest(output.read_bytes()), "versions": result["environment"]}), flush=True)

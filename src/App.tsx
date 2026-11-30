@@ -27,6 +27,7 @@ import { IntegrationPage } from "./care/IntegrationPage";
 import { MeasurementPage } from "./care/MeasurementPage";
 import { RelationshipsPage } from "./care/RelationshipsPage";
 import { DataPage } from "./care/DataPage";
+import { EvaluationPage } from "./care/EvaluationPage";
 import { useData } from "./care/useData";
 import { modeLabel } from "./care/dataLabels";
 import { hasSafetyLanguage } from "./care/model";
@@ -50,6 +51,7 @@ import {
 import { Breathing, Modal, SafetyContent } from "./care/ui";
 import "./App.css";
 const NAV = [
+  { id: "evaluation", icon: BookOpen, zh: "評估與證據", en: "Evaluation & evidence" },
   { id: "home", icon: Home, zh: "我的日常", en: "My day" },
   {
     id: "measurements",
@@ -85,12 +87,12 @@ export default function App() {
   }, []);
   const [lang, setLang] = useState<Lang>(() => {
     try {
-      const s = localStorage.getItem("aura-care-language");
+      const s = new URLSearchParams(location.search).get("lang") ?? localStorage.getItem("aura-care-medicine-language");
       if (s === "zh" || s === "en") return s;
     } catch {}
     return navigator.language.startsWith("zh") ? "zh" : "en";
   });
-  const [requestedPage, setPage] = useState<Page>("home"),
+  const [requestedPage, setPage] = useState<Page>(location.hash === "#evaluation" ? "evaluation" : "home"),
     [guestHospitalId, setHospitalId] = useState("qingchuan"),
     [guestPersonaId, setPersonaId] = useState("nurse");
   const [hospitals, setHospitals] = useState<Hospital[]>(HOSPITALS);
@@ -143,6 +145,7 @@ export default function App() {
     );
   const navigate = (p: Page) => {
     setPage(p);
+    history.replaceState(null, "", `#${p}`);
     setMenuOpen(false);
     if (p !== "resources") setResourceTopic("all");
     window.scrollTo({ top: 0, behavior: "instant" });
@@ -172,13 +175,13 @@ export default function App() {
   }, [toast]);
   useEffect(() => {
     try {
-      localStorage.setItem("aura-care-language", lang);
+      localStorage.setItem("aura-care-medicine-language", lang);
     } catch {}
     document.documentElement.lang = lang === "zh" ? "zh-Hant" : "en";
     document.title = txt(
       lang,
-      "AURA Care｜醫院員工健康支持入口",
-      "AURA Care | Hospital staff support portal starter",
+      "AURA Care Medicine｜自主支持與可檢查的證據",
+      "AURA Care Medicine | Employee-led support, inspectable evidence",
     );
   }, [lang]);
   const startTour = () => {
@@ -246,6 +249,7 @@ export default function App() {
     },
   ];
   const heading: Record<Page, [string, string, string, string]> = {
+    evaluation: ["把證據攤開來看。", "Evidence you can inspect.", "外部 ECG 間期、參考軟體與固定文字案例；結果與限制一起呈現。", "External ECG intervals, reference software and fixed text cases. Results and limitations, together."],
     measurements: [
       "用實際量測，補足感受。",
       "Measure beyond how you feel.",
@@ -383,7 +387,7 @@ export default function App() {
           </button>
           <div className="sidebar-footer">
             <span className="tiny-orb" />
-            STEM2Connect 2026
+            AI for Medicine 2026
           </div>
         </div>
       </aside>
@@ -555,6 +559,11 @@ export default function App() {
                 "Directory configuration could not load. Built-in synthetic fixtures are shown; check the configuration file.",
               )}
             </div>
+          )}
+          {page === "home" && canUse && (
+            <section className="platform-banner">
+              <BookOpen size={20} /><div><strong>{txt(lang,"AI for Medicine：評估與證據","AI for Medicine: evaluation & evidence")}</strong><span>{txt(lang,"54 份外部 ECG 紀錄、162 個片段，及公開的文字分類基準比較。","54 external ECG recordings, 162 windows and a transparent text-routing baseline comparison.")}</span></div><button className="text-button" onClick={()=>navigate("evaluation")}>{txt(lang,"查看與重算","Inspect & recompute")} <ChevronRight size={15}/></button>
+            </section>
           )}
           {page === "home" && canUse && (
             <div className="platform-banner">
@@ -753,6 +762,7 @@ export default function App() {
             />
           )}
           {page === "about" && <AboutPage lang={lang} tour={startTour} />}
+          {page === "evaluation" && <EvaluationPage lang={lang} />}
           {page === "integration" && (
             <IntegrationPage
               lang={lang}

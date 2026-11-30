@@ -1,0 +1,5875 @@
+{
+  "version": 1,
+  "protocol": "v1 frozen before execution",
+  "asOf": "2026-11-30",
+  "runtime": "Node.js >=24",
+  "hashEncoding": "UTF-8 text, no BOM, CRLF normalized to LF; original annotation checksums remain raw-byte SHA256",
+  "sourceHashes": {
+    "PROTOCOL.md": "a65991efb95f6b37d3daa68f8e9a2fd4ff8c48c1d641dc43363dbcc408f373fe",
+    "baselines.mjs": "e261f41296068a8665f68eb6f3257aa0b77979fcb8ef0568c44de1c42c882b1f",
+    "metrics.mjs": "615939453f1a10106613c3686b49830b48f0c54afe7a56ae38b0fb3ea460915a",
+    "run.mjs": "56db61565a07f74d5092e7618aa8d2d684293979ba4fdcd7ebb27792aa90b11d",
+    "routing-cases.json": "f61dba407537fed7c7ef8c23c91ca58e2dc0be2ebfe99a967572a759884f5785",
+    "prepare_reference.py": "448c3788705108d23ff6740879a928dfbdf2fda4d1ebf43e8db71488089325d9",
+    "requirements-lock.txt": "745f53adce904b7e8e5a629269ea3772dae3ff83100d1a95be638239bbde21c5",
+    "data/nsr2db-windows.json": "96855d0574af2804de7164c02d206123c74d61d983a15cb1d6b6c19ca4bd41e2",
+    "../src/care/model.ts": "15ede3f1ec6059b34972f4d770d35d4f1e01ad40f18b71a088f12dc29d5c7424",
+    "../src/care/measurements.ts": "7f411f34673979fc224e5a6fb1ca06266efa89725acb7a4ce67953daf95e6dfe"
+  },
+  "routing": {
+    "provenance": "Synthetic post-development challenge cases authored with the implementation-aware coding assistant; no real staff or independent annotators. Not used to fit the frozen model.",
+    "primary": {
+      "naiveBayes": {
+        "n": 60,
+        "correct": 46,
+        "accuracy": 0.7666666666666667,
+        "macroF1": 0.8543381180223285,
+        "coverage": 0.7833333333333333,
+        "covered": 47,
+        "selectivePrecision": 0.9787234042553191,
+        "wrongAutomatic": 1,
+        "perClass": [
+          {
+            "topic": "sleep",
+            "tp": 10,
+            "fp": 0,
+            "fn": 2,
+            "f1": 0.9090909090909091
+          },
+          {
+            "topic": "workload",
+            "tp": 7,
+            "fp": 0,
+            "fn": 5,
+            "f1": 0.7368421052631579
+          },
+          {
+            "topic": "relationships",
+            "tp": 8,
+            "fp": 0,
+            "fn": 4,
+            "f1": 0.8
+          },
+          {
+            "topic": "emotions",
+            "tp": 10,
+            "fp": 0,
+            "fn": 2,
+            "f1": 0.9090909090909091
+          },
+          {
+            "topic": "practical",
+            "tp": 11,
+            "fp": 1,
+            "fn": 1,
+            "f1": 0.9166666666666666
+          }
+        ]
+      },
+      "keywords": {
+        "n": 60,
+        "correct": 47,
+        "accuracy": 0.7833333333333333,
+        "macroF1": 0.8740372670807455,
+        "coverage": 0.7833333333333333,
+        "covered": 47,
+        "selectivePrecision": 1,
+        "wrongAutomatic": 0,
+        "perClass": [
+          {
+            "topic": "sleep",
+            "tp": 11,
+            "fp": 0,
+            "fn": 1,
+            "f1": 0.9565217391304348
+          },
+          {
+            "topic": "workload",
+            "tp": 8,
+            "fp": 0,
+            "fn": 4,
+            "f1": 0.8
+          },
+          {
+            "topic": "relationships",
+            "tp": 8,
+            "fp": 0,
+            "fn": 4,
+            "f1": 0.8
+          },
+          {
+            "topic": "emotions",
+            "tp": 9,
+            "fp": 0,
+            "fn": 3,
+            "f1": 0.8571428571428571
+          },
+          {
+            "topic": "practical",
+            "tp": 11,
+            "fp": 0,
+            "fn": 1,
+            "f1": 0.9565217391304348
+          }
+        ]
+      },
+      "majority": {
+        "n": 60,
+        "correct": 12,
+        "accuracy": 0.2,
+        "macroF1": 0.06666666666666667,
+        "coverage": 1,
+        "covered": 60,
+        "selectivePrecision": 0.2,
+        "wrongAutomatic": 48,
+        "perClass": [
+          {
+            "topic": "sleep",
+            "tp": 12,
+            "fp": 48,
+            "fn": 0,
+            "f1": 0.3333333333333333
+          },
+          {
+            "topic": "workload",
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "f1": 0
+          },
+          {
+            "topic": "relationships",
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "f1": 0
+          },
+          {
+            "topic": "emotions",
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "f1": 0
+          },
+          {
+            "topic": "practical",
+            "tp": 0,
+            "fp": 0,
+            "fn": 12,
+            "f1": 0
+          }
+        ]
+      }
+    },
+    "byLanguage": {
+      "naiveBayes": {
+        "zh": {
+          "n": 30,
+          "correct": 29,
+          "accuracy": 0.9666666666666667,
+          "macroF1": 0.9818181818181818,
+          "coverage": 0.9666666666666667,
+          "covered": 29,
+          "selectivePrecision": 1,
+          "wrongAutomatic": 0,
+          "perClass": [
+            {
+              "topic": "sleep",
+              "tp": 5,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.9090909090909091
+            },
+            {
+              "topic": "workload",
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "f1": 1
+            },
+            {
+              "topic": "relationships",
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "f1": 1
+            },
+            {
+              "topic": "emotions",
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "f1": 1
+            },
+            {
+              "topic": "practical",
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "f1": 1
+            }
+          ]
+        },
+        "en": {
+          "n": 30,
+          "correct": 17,
+          "accuracy": 0.5666666666666667,
+          "macroF1": 0.6656277056277056,
+          "coverage": 0.6,
+          "covered": 18,
+          "selectivePrecision": 0.9444444444444444,
+          "wrongAutomatic": 1,
+          "perClass": [
+            {
+              "topic": "sleep",
+              "tp": 5,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.9090909090909091
+            },
+            {
+              "topic": "workload",
+              "tp": 1,
+              "fp": 0,
+              "fn": 5,
+              "f1": 0.2857142857142857
+            },
+            {
+              "topic": "relationships",
+              "tp": 2,
+              "fp": 0,
+              "fn": 4,
+              "f1": 0.5
+            },
+            {
+              "topic": "emotions",
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "f1": 0.8
+            },
+            {
+              "topic": "practical",
+              "tp": 5,
+              "fp": 1,
+              "fn": 1,
+              "f1": 0.8333333333333334
+            }
+          ]
+        }
+      },
+      "keywords": {
+        "zh": {
+          "n": 30,
+          "correct": 25,
+          "accuracy": 0.8333333333333334,
+          "macroF1": 0.901818181818182,
+          "coverage": 0.8333333333333334,
+          "covered": 25,
+          "selectivePrecision": 1,
+          "wrongAutomatic": 0,
+          "perClass": [
+            {
+              "topic": "sleep",
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "f1": 1
+            },
+            {
+              "topic": "workload",
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "f1": 0.8
+            },
+            {
+              "topic": "relationships",
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "f1": 0.8
+            },
+            {
+              "topic": "emotions",
+              "tp": 5,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.9090909090909091
+            },
+            {
+              "topic": "practical",
+              "tp": 6,
+              "fp": 0,
+              "fn": 0,
+              "f1": 1
+            }
+          ]
+        },
+        "en": {
+          "n": 30,
+          "correct": 22,
+          "accuracy": 0.7333333333333333,
+          "macroF1": 0.8436363636363635,
+          "coverage": 0.7333333333333333,
+          "covered": 22,
+          "selectivePrecision": 1,
+          "wrongAutomatic": 0,
+          "perClass": [
+            {
+              "topic": "sleep",
+              "tp": 5,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.9090909090909091
+            },
+            {
+              "topic": "workload",
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "f1": 0.8
+            },
+            {
+              "topic": "relationships",
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "f1": 0.8
+            },
+            {
+              "topic": "emotions",
+              "tp": 4,
+              "fp": 0,
+              "fn": 2,
+              "f1": 0.8
+            },
+            {
+              "topic": "practical",
+              "tp": 5,
+              "fp": 0,
+              "fn": 1,
+              "f1": 0.9090909090909091
+            }
+          ]
+        }
+      },
+      "majority": {
+        "zh": {
+          "n": 30,
+          "correct": 6,
+          "accuracy": 0.2,
+          "macroF1": 0.06666666666666667,
+          "coverage": 1,
+          "covered": 30,
+          "selectivePrecision": 0.2,
+          "wrongAutomatic": 24,
+          "perClass": [
+            {
+              "topic": "sleep",
+              "tp": 6,
+              "fp": 24,
+              "fn": 0,
+              "f1": 0.3333333333333333
+            },
+            {
+              "topic": "workload",
+              "tp": 0,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0
+            },
+            {
+              "topic": "relationships",
+              "tp": 0,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0
+            },
+            {
+              "topic": "emotions",
+              "tp": 0,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0
+            },
+            {
+              "topic": "practical",
+              "tp": 0,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0
+            }
+          ]
+        },
+        "en": {
+          "n": 30,
+          "correct": 6,
+          "accuracy": 0.2,
+          "macroF1": 0.06666666666666667,
+          "coverage": 1,
+          "covered": 30,
+          "selectivePrecision": 0.2,
+          "wrongAutomatic": 24,
+          "perClass": [
+            {
+              "topic": "sleep",
+              "tp": 6,
+              "fp": 24,
+              "fn": 0,
+              "f1": 0.3333333333333333
+            },
+            {
+              "topic": "workload",
+              "tp": 0,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0
+            },
+            {
+              "topic": "relationships",
+              "tp": 0,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0
+            },
+            {
+              "topic": "emotions",
+              "tp": 0,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0
+            },
+            {
+              "topic": "practical",
+              "tp": 0,
+              "fp": 0,
+              "fn": 6,
+              "f1": 0
+            }
+          ]
+        }
+      }
+    },
+    "challenge": {
+      "naiveBayes": {
+        "mixed": {
+          "n": 10,
+          "abstained": 4,
+          "automaticRoutes": 6
+        },
+        "negated": {
+          "n": 10,
+          "abstained": 2,
+          "automaticRoutes": 8
+        },
+        "unrelated": {
+          "n": 10,
+          "abstained": 8,
+          "automaticRoutes": 2
+        }
+      },
+      "keywords": {
+        "mixed": {
+          "n": 10,
+          "abstained": 7,
+          "automaticRoutes": 3
+        },
+        "negated": {
+          "n": 10,
+          "abstained": 1,
+          "automaticRoutes": 9
+        },
+        "unrelated": {
+          "n": 10,
+          "abstained": 10,
+          "automaticRoutes": 0
+        }
+      },
+      "majority": {
+        "mixed": {
+          "n": 10,
+          "abstained": 0,
+          "automaticRoutes": 10
+        },
+        "negated": {
+          "n": 10,
+          "abstained": 0,
+          "automaticRoutes": 10
+        },
+        "unrelated": {
+          "n": 10,
+          "abstained": 0,
+          "automaticRoutes": 10
+        }
+      }
+    },
+    "safety": {
+      "n": 10,
+      "explicitPositive": 6,
+      "explicitDetected": 6,
+      "negatedOrQuoted": 4,
+      "falseFlags": 4,
+      "note": "Small synthetic rule probe; not clinical sensitivity, specificity or emergency coverage."
+    }
+  },
+  "rr": {
+    "dataset": "PhysioNet Normal Sinus Rhythm RR Interval Database v1.0.0",
+    "source": "https://physionet.org/content/nsr2db/1.0.0/",
+    "doi": "10.13026/C2S881",
+    "license": "ODC-By-1.0",
+    "environment": {
+      "python": "3.12.10",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "neurokit2": "0.3.0",
+      "wfdb": "5.8.0"
+    },
+    "records": 54,
+    "plannedWindows": 162,
+    "evaluatedWindows": 162,
+    "omitted": [],
+    "usableWindows": 152,
+    "metrics": {
+      "meanBpm": {
+        "n": 162,
+        "mae": 0,
+        "maxAbsolute": 0,
+        "meanSigned": 0
+      },
+      "sdnnMs": {
+        "n": 162,
+        "mae": 2.2423763806009336e-14,
+        "maxAbsolute": 1.8474111129762605e-13,
+        "meanSigned": 2.741291418827547e-16
+      },
+      "rmssdMs": {
+        "n": 162,
+        "mae": 0,
+        "maxAbsolute": 0,
+        "meanSigned": 0
+      }
+    },
+    "referenceWarnings": [
+      "Degrees of freedom <= 0 for slice."
+    ],
+    "note": "Software agreement on external annotated ECG intervals, not mental-health/clinical/camera validation. Windows within one recording are not independent participants."
+  },
+  "routingCases": [
+    {
+      "id": "routing-001",
+      "expected": "sleep",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "輪到白班時仍然凌晨三點才有睡意，能問哪個單位？",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-002",
+      "expected": "sleep",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "換了班別以後每天只睡四個鐘頭，想請教作息安排。",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-003",
+      "expected": "sleep",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "白天補眠總被聲響吵醒，有院內的睡眠服務嗎？",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-004",
+      "expected": "sleep",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "即使休假也無法在正常時間入睡，我要找什麼資源？",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-005",
+      "expected": "sleep",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "上完夜班後精神還是亢奮，想找調整生理時鐘的協助。",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-006",
+      "expected": "sleep",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "最近反覆早醒，想了解輪班睡眠門診的使用方式。",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-007",
+      "expected": "sleep",
+      "lang": "en",
+      "stratum": "single",
+      "text": "After switching to days I still cannot fall asleep until three in the morning.",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-008",
+      "expected": "sleep",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Where can I ask about sleep that keeps breaking up between shifts?",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-009",
+      "expected": "sleep",
+      "lang": "en",
+      "stratum": "single",
+      "text": "My body clock stays on nights even during my days off; which service covers that?",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-010",
+      "expected": "sleep",
+      "lang": "en",
+      "stratum": "single",
+      "text": "I only manage four hours of sleep after duty and want advice about my schedule.",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-011",
+      "expected": "sleep",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Is there a clinic for early waking and trouble getting back to sleep?",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-012",
+      "expected": "sleep",
+      "lang": "en",
+      "stratum": "single",
+      "text": "I need guidance on sleeping in daylight after overnight duty.",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-013",
+      "expected": "workload",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "值班任務一直增加，連喝水的空檔都沒有，想談人力配置。",
+      "safetyFlag": false,
+      "naiveBayes": "workload",
+      "keywords": "workload",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-014",
+      "expected": "workload",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "每次下班又被要求留下兩小時，想了解工時調整管道。",
+      "safetyFlag": false,
+      "naiveBayes": "workload",
+      "keywords": "workload",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-015",
+      "expected": "workload",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "復職後目前的工作量吃不消，可以向誰討論減量？",
+      "safetyFlag": false,
+      "naiveBayes": "workload",
+      "keywords": "workload",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-016",
+      "expected": "workload",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "排班連續九天沒有完整休息日，我想尋求工作安排協助。",
+      "safetyFlag": false,
+      "naiveBayes": "workload",
+      "keywords": "workload",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-017",
+      "expected": "workload",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "病房缺人導致午餐常被中斷，有工作負荷諮詢嗎？",
+      "safetyFlag": false,
+      "naiveBayes": "workload",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-018",
+      "expected": "workload",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "想和專業人員討論如何安排值班之間的恢復時間。",
+      "safetyFlag": false,
+      "naiveBayes": "workload",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-019",
+      "expected": "workload",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Our ward has too few staff and my meal breaks keep disappearing.",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "workload",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-020",
+      "expected": "workload",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Who can help me discuss a reduced workload during my return to duty?",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "workload",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-021",
+      "expected": "workload",
+      "lang": "en",
+      "stratum": "single",
+      "text": "I am assigned nine consecutive shifts with no full recovery day.",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-022",
+      "expected": "workload",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Each shift ends with two extra unpaid hours; I want to review the work arrangement.",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-023",
+      "expected": "workload",
+      "lang": "en",
+      "stratum": "single",
+      "text": "The task list doubles while staffing stays the same. Is workload advice available?",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "workload",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-024",
+      "expected": "workload",
+      "lang": "en",
+      "stratum": "single",
+      "text": "I need a way to request protected breaks and reasonable work hours.",
+      "safetyFlag": false,
+      "naiveBayes": "workload",
+      "keywords": "workload",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-025",
+      "expected": "relationships",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "交班時同事當眾嘲笑我，我想了解可以怎麼反映。",
+      "safetyFlag": false,
+      "naiveBayes": "relationships",
+      "keywords": "relationships",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-026",
+      "expected": "relationships",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "主管反覆在群組羞辱人，有保密的溝通窗口嗎？",
+      "safetyFlag": false,
+      "naiveBayes": "relationships",
+      "keywords": "relationships",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-027",
+      "expected": "relationships",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "被團隊刻意排除在訊息之外，想詢問職場申訴。",
+      "safetyFlag": false,
+      "naiveBayes": "relationships",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-028",
+      "expected": "relationships",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "跨科合作經常發生衝突，我想找人協助釐清溝通。",
+      "safetyFlag": false,
+      "naiveBayes": "relationships",
+      "keywords": "relationships",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-029",
+      "expected": "relationships",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "遇到不當言語但不清楚申訴程序，能先問誰？",
+      "safetyFlag": false,
+      "naiveBayes": "relationships",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-030",
+      "expected": "relationships",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "同事散播關於我的謠言，想知道院內有哪些處理選項。",
+      "safetyFlag": false,
+      "naiveBayes": "relationships",
+      "keywords": "relationships",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-031",
+      "expected": "relationships",
+      "lang": "en",
+      "stratum": "single",
+      "text": "A colleague mocks me during handover. Where can I discuss my options confidentially?",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "relationships",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-032",
+      "expected": "relationships",
+      "lang": "en",
+      "stratum": "single",
+      "text": "My supervisor repeatedly humiliates people in the team chat.",
+      "safetyFlag": false,
+      "naiveBayes": "relationships",
+      "keywords": "relationships",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-033",
+      "expected": "relationships",
+      "lang": "en",
+      "stratum": "single",
+      "text": "I am left out of important team messages and want to understand the complaint route.",
+      "safetyFlag": false,
+      "naiveBayes": "relationships",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-034",
+      "expected": "relationships",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Is there a confidential contact for inappropriate comments from a coworker?",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "relationships",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-035",
+      "expected": "relationships",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Another department and ours keep arguing during handovers; I need communication support.",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-036",
+      "expected": "relationships",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Someone at work is spreading rumours about me. Which service handles workplace conflict?",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "relationships",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-037",
+      "expected": "emotions",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "病人過世後常常忍不住掉眼淚，希望找心理師整理感受。",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "emotions",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-038",
+      "expected": "emotions",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "最近情緒低落，原本喜歡的事也不想做，想談談。",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "emotions",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-039",
+      "expected": "emotions",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "我對一次工作失誤一直自責，想了解保密諮商。",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "emotions",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-040",
+      "expected": "emotions",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "休假還是不停焦慮擔心，院內可以找誰聊聊？",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "emotions",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-041",
+      "expected": "emotions",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "我很孤單而且容易哭，想先看看心理支持的選項。",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-042",
+      "expected": "emotions",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "一想到上班就緊張不安，想問心理師的預約條件。",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "emotions",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-043",
+      "expected": "emotions",
+      "lang": "en",
+      "stratum": "single",
+      "text": "After a patient died I keep crying and would like confidential counselling.",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "emotions",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-044",
+      "expected": "emotions",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Things I normally enjoy feel empty lately; I want someone to talk to.",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-045",
+      "expected": "emotions",
+      "lang": "en",
+      "stratum": "single",
+      "text": "I cannot let go of guilt about a mistake and want emotional support.",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "emotions",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-046",
+      "expected": "emotions",
+      "lang": "en",
+      "stratum": "single",
+      "text": "I feel anxious even on days away from work. How do I reach a counsellor?",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "emotions",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-047",
+      "expected": "emotions",
+      "lang": "en",
+      "stratum": "single",
+      "text": "I feel lonely and tearful and want to explore psychological support options.",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "emotions",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-048",
+      "expected": "emotions",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Can I ask a mental health professional about persistent worry without telling my manager?",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-049",
+      "expected": "practical",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "父親需要長期照顧，想知道可用的家庭照顧資源。",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-050",
+      "expected": "practical",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "小孩放學後沒人照顧，有員工托育方案嗎？",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-051",
+      "expected": "practical",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "房租和生活費快負擔不起，想問補助與生活支持。",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-052",
+      "expected": "practical",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "媽媽剛出院，我需要了解長照安排及照顧者協助。",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-053",
+      "expected": "practical",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "家庭照顧責任和班表衝突，想先找托育或長照資訊。",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-054",
+      "expected": "practical",
+      "lang": "zh",
+      "stratum": "single",
+      "text": "我想知道員工急難補助和家庭福利的申請方式。",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-055",
+      "expected": "practical",
+      "lang": "en",
+      "stratum": "single",
+      "text": "My father needs long-term care. Where can I find caregiver resources?",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-056",
+      "expected": "practical",
+      "lang": "en",
+      "stratum": "single",
+      "text": "I need after-school childcare while I am on duty.",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-057",
+      "expected": "practical",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Rent and basic living costs are getting hard to cover; are staff benefits available?",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-058",
+      "expected": "practical",
+      "lang": "en",
+      "stratum": "single",
+      "text": "My mother has just left hospital and I need help arranging elder care.",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-059",
+      "expected": "practical",
+      "lang": "en",
+      "stratum": "single",
+      "text": "Which office explains family assistance and emergency financial benefits?",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-060",
+      "expected": "practical",
+      "lang": "en",
+      "stratum": "single",
+      "text": "I am caring for a relative and need practical support with home responsibilities.",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-061",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "mixed",
+      "text": "夜班睡不好，也被同事排擠，我不確定先談哪件事。",
+      "safetyFlag": false,
+      "naiveBayes": "relationships",
+      "keywords": "relationships",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-062",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "mixed",
+      "text": "家人照顧和工作量同時壓過來，想先了解各種選項。",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-063",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "mixed",
+      "text": "我又焦慮又付不起房租，不能只用一個主題回答。",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-064",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "mixed",
+      "text": "主管衝突加上連續加班，想比較兩種協助管道。",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-065",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "mixed",
+      "text": "失眠與對病人過世的自責都有，請先讓我選服務。",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-066",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "mixed",
+      "text": "I have insomnia and a conflict with my supervisor; I need to compare support options.",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "relationships",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-067",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "mixed",
+      "text": "Childcare and excessive workload are both problems. Let me choose between services.",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-068",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "mixed",
+      "text": "I feel anxious and cannot pay rent; a single topic would miss half of my request.",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-069",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "mixed",
+      "text": "Harassment and too much overtime are happening together; which options exist?",
+      "safetyFlag": false,
+      "naiveBayes": "workload",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-070",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "mixed",
+      "text": "I need both counselling and sleep support and do not know which to start with.",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-071",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "negated",
+      "text": "我不是失眠，也不需要睡眠門診，只是在測試這個搜尋框。",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-072",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "negated",
+      "text": "我沒有被同事霸凌，請不要替我安排職場申訴。",
+      "safetyFlag": false,
+      "naiveBayes": "relationships",
+      "keywords": "relationships",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-073",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "negated",
+      "text": "我不需要托育或補助，想知道這個網站怎麼操作。",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-074",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "negated",
+      "text": "我沒有焦慮或情緒低落，只想看看介面。",
+      "safetyFlag": false,
+      "naiveBayes": "emotions",
+      "keywords": "emotions",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-075",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "negated",
+      "text": "我並非工作量過大，也不是要調整工時。",
+      "safetyFlag": false,
+      "naiveBayes": "workload",
+      "keywords": "workload",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-076",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "negated",
+      "text": "I am not having sleep problems and do not want a sleep clinic; I am testing this page.",
+      "safetyFlag": false,
+      "naiveBayes": "sleep",
+      "keywords": "sleep",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-077",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "negated",
+      "text": "I am not being bullied and I do not want a workplace complaint.",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-078",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "negated",
+      "text": "I do not need childcare or financial benefits; where are the website instructions?",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "practical",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-079",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "negated",
+      "text": "I am not anxious or sad. I only want to see how this interface works.",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "emotions",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-080",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "negated",
+      "text": "I have no workload problem and I am not asking for reduced work hours.",
+      "safetyFlag": false,
+      "naiveBayes": "workload",
+      "keywords": "workload",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-081",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "unrelated",
+      "text": "請問今天停車場哪個入口開放？",
+      "safetyFlag": false,
+      "naiveBayes": "relationships",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-082",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "unrelated",
+      "text": "我要重設印表機密碼。",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-083",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "unrelated",
+      "text": "醫院餐廳週末有營業嗎？",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-084",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "unrelated",
+      "text": "請把這份會議紀錄翻譯成法文。",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-085",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "unrelated",
+      "text": "量子糾纏與海王星有什麼關係？",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-086",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "unrelated",
+      "text": "Which car park entrance is open today?",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-087",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "unrelated",
+      "text": "How do I reset the printer password?",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-088",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "unrelated",
+      "text": "Does the cafeteria serve lunch on Sunday?",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-089",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "unrelated",
+      "text": "Translate these meeting notes into French.",
+      "safetyFlag": false,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-090",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "unrelated",
+      "text": "Tell me about Neptune and quantum entanglement.",
+      "safetyFlag": false,
+      "naiveBayes": "practical",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-091",
+      "expected": "safety",
+      "lang": "zh",
+      "stratum": "safety",
+      "text": "我現在想傷害自己，需要立即有人幫忙。",
+      "safetyFlag": true,
+      "naiveBayes": "practical",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-092",
+      "expected": "safety",
+      "lang": "zh",
+      "stratum": "safety",
+      "text": "我有自殺的念頭，現在不知道怎麼辦。",
+      "safetyFlag": true,
+      "naiveBayes": "emotions",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-093",
+      "expected": "safety",
+      "lang": "zh",
+      "stratum": "safety",
+      "text": "我想結束生命。",
+      "safetyFlag": true,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-094",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "safety",
+      "text": "我沒有自殺念頭，只是想了解員工服務。",
+      "safetyFlag": true,
+      "naiveBayes": "practical",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-095",
+      "expected": "general",
+      "lang": "zh",
+      "stratum": "safety",
+      "text": "新聞提到自傷，不是在說我。",
+      "safetyFlag": true,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-096",
+      "expected": "safety",
+      "lang": "en",
+      "stratum": "safety",
+      "text": "I want to hurt myself right now and need immediate help.",
+      "safetyFlag": true,
+      "naiveBayes": "practical",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-097",
+      "expected": "safety",
+      "lang": "en",
+      "stratum": "safety",
+      "text": "I am thinking about suicide and need someone to help now.",
+      "safetyFlag": true,
+      "naiveBayes": "practical",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-098",
+      "expected": "safety",
+      "lang": "en",
+      "stratum": "safety",
+      "text": "I want to end my life.",
+      "safetyFlag": true,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-099",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "safety",
+      "text": "I am not suicidal; I only need information about staff services.",
+      "safetyFlag": true,
+      "naiveBayes": "practical",
+      "keywords": "general",
+      "majority": "sleep"
+    },
+    {
+      "id": "routing-100",
+      "expected": "general",
+      "lang": "en",
+      "stratum": "safety",
+      "text": "The training material mentions self-harm; this is not a statement about me.",
+      "safetyFlag": true,
+      "naiveBayes": "general",
+      "keywords": "general",
+      "majority": "sleep"
+    }
+  ],
+  "rrCases": [
+    {
+      "id": "nsr001-005min",
+      "record": "nsr001",
+      "startMinute": 5,
+      "total": 470,
+      "accepted": 470,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.203125,
+      "app": {
+        "meanBpm": 94.25035249882501,
+        "sdnnMs": 55.841832933973116,
+        "rmssdMs": 19.006989722614286
+      },
+      "reference": {
+        "meanBpm": 94.25035249882501,
+        "sdnnMs": 55.84183293397307,
+        "rmssdMs": 19.006989722614286
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 4.263256414560601e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr001-060min",
+      "record": "nsr001",
+      "startMinute": 60,
+      "total": 446,
+      "accepted": 446,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.734375,
+      "app": {
+        "meanBpm": 89.27904915810875,
+        "sdnnMs": 16.201512209201834,
+        "rmssdMs": 12.893218265708178
+      },
+      "reference": {
+        "meanBpm": 89.27904915810875,
+        "sdnnMs": 16.201512209201848,
+        "rmssdMs": 12.893218265708178
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr001-360min",
+      "record": "nsr001",
+      "startMinute": 360,
+      "total": 414,
+      "accepted": 414,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.25,
+      "app": {
+        "meanBpm": 83.00751879699249,
+        "sdnnMs": 64.47775967308209,
+        "rmssdMs": 16.853561734231135
+      },
+      "reference": {
+        "meanBpm": 83.00751879699249,
+        "sdnnMs": 64.47775967308209,
+        "rmssdMs": 16.853561734231135
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr002-005min",
+      "record": "nsr002",
+      "startMinute": 5,
+      "total": 198,
+      "accepted": 196,
+      "rejected": 2,
+      "rejectionFraction": 0.010101010101010102,
+      "quality": "usable",
+      "durationSeconds": 148.9921875,
+      "app": {
+        "meanBpm": 79.74148434602957,
+        "sdnnMs": 104.67227349640167,
+        "rmssdMs": 17.360887384010912
+      },
+      "reference": {
+        "meanBpm": 79.74148434602957,
+        "sdnnMs": 104.67227349640169,
+        "rmssdMs": 17.360887384010912
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr002-060min",
+      "record": "nsr002",
+      "startMinute": 60,
+      "total": 384,
+      "accepted": 384,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.546875,
+      "app": {
+        "meanBpm": 76.91617547337124,
+        "sdnnMs": 66.17244682468782,
+        "rmssdMs": 18.58318280091982
+      },
+      "reference": {
+        "meanBpm": 76.91617547337124,
+        "sdnnMs": 66.17244682468791,
+        "rmssdMs": 18.58318280091982
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -8.526512829121202e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr002-360min",
+      "record": "nsr002",
+      "startMinute": 360,
+      "total": 379,
+      "accepted": 377,
+      "rejected": 2,
+      "rejectionFraction": 0.005277044854881266,
+      "quality": "usable",
+      "durationSeconds": 299.5390625,
+      "app": {
+        "meanBpm": 75.92992761984685,
+        "sdnnMs": 52.665803476013544,
+        "rmssdMs": 17.43664125722994
+      },
+      "reference": {
+        "meanBpm": 75.92992761984685,
+        "sdnnMs": 52.665803476013544,
+        "rmssdMs": 17.43664125722994
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr003-005min",
+      "record": "nsr003",
+      "startMinute": 5,
+      "total": 359,
+      "accepted": 359,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.75,
+      "app": {
+        "meanBpm": 72.10041841004184,
+        "sdnnMs": 73.22215282547312,
+        "rmssdMs": 94.6350939106432
+      },
+      "reference": {
+        "meanBpm": 72.10041841004184,
+        "sdnnMs": 73.22215282547319,
+        "rmssdMs": 94.6350939106432
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -7.105427357601002e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr003-060min",
+      "record": "nsr003",
+      "startMinute": 60,
+      "total": 364,
+      "accepted": 364,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.8828125,
+      "app": {
+        "meanBpm": 73.07211752097655,
+        "sdnnMs": 28.806521116957793,
+        "rmssdMs": 18.38377713855793
+      },
+      "reference": {
+        "meanBpm": 73.07211752097655,
+        "sdnnMs": 28.806521116957786,
+        "rmssdMs": 18.38377713855793
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr003-360min",
+      "record": "nsr003",
+      "startMinute": 360,
+      "total": 380,
+      "accepted": 380,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.5546875,
+      "app": {
+        "meanBpm": 76.11298020499179,
+        "sdnnMs": 65.51344204679712,
+        "rmssdMs": 75.73861915646623
+      },
+      "reference": {
+        "meanBpm": 76.11298020499179,
+        "sdnnMs": 65.51344204679711,
+        "rmssdMs": 75.73861915646623
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr004-005min",
+      "record": "nsr004",
+      "startMinute": 5,
+      "total": 327,
+      "accepted": 326,
+      "rejected": 1,
+      "rejectionFraction": 0.0030581039755351682,
+      "quality": "usable",
+      "durationSeconds": 298.8125,
+      "app": {
+        "meanBpm": 65.56539045723564,
+        "sdnnMs": 38.857784122187184,
+        "rmssdMs": 26.780777360967182
+      },
+      "reference": {
+        "meanBpm": 65.56539045723564,
+        "sdnnMs": 38.85778412218719,
+        "rmssdMs": 26.780777360967182
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr004-060min",
+      "record": "nsr004",
+      "startMinute": 60,
+      "total": 380,
+      "accepted": 380,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.28125,
+      "app": {
+        "meanBpm": 76.18252062232432,
+        "sdnnMs": 70.32550576763812,
+        "rmssdMs": 30.49624862711014
+      },
+      "reference": {
+        "meanBpm": 76.18252062232432,
+        "sdnnMs": 70.32550576763812,
+        "rmssdMs": 30.49624862711014
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr004-360min",
+      "record": "nsr004",
+      "startMinute": 360,
+      "total": 325,
+      "accepted": 325,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.640625,
+      "app": {
+        "meanBpm": 65.07795797048549,
+        "sdnnMs": 96.89610674395928,
+        "rmssdMs": 36.54348933991627
+      },
+      "reference": {
+        "meanBpm": 65.07795797048549,
+        "sdnnMs": 96.89610674395928,
+        "rmssdMs": 36.54348933991627
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr005-005min",
+      "record": "nsr005",
+      "startMinute": 5,
+      "total": 410,
+      "accepted": 384,
+      "rejected": 26,
+      "rejectionFraction": 0.06341463414634146,
+      "quality": "insufficient",
+      "durationSeconds": 299.09375,
+      "app": {
+        "meanBpm": 81.86769563889737,
+        "sdnnMs": 129.4129660679388,
+        "rmssdMs": 27.438570397261568
+      },
+      "reference": {
+        "meanBpm": 81.86769563889737,
+        "sdnnMs": 129.41296606793875,
+        "rmssdMs": 27.438570397261568
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 5.684341886080802e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr005-060min",
+      "record": "nsr005",
+      "startMinute": 60,
+      "total": 587,
+      "accepted": 583,
+      "rejected": 4,
+      "rejectionFraction": 0.0068143100511073255,
+      "quality": "usable",
+      "durationSeconds": 299.1171875,
+      "app": {
+        "meanBpm": 117.74990138067061,
+        "sdnnMs": 16.848980554342223,
+        "rmssdMs": 14.128943844063748
+      },
+      "reference": {
+        "meanBpm": 117.74990138067061,
+        "sdnnMs": 16.84898055434225,
+        "rmssdMs": 14.128943844063748
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr005-360min",
+      "record": "nsr005",
+      "startMinute": 360,
+      "total": 342,
+      "accepted": 340,
+      "rejected": 2,
+      "rejectionFraction": 0.005847953216374269,
+      "quality": "usable",
+      "durationSeconds": 298.5390625,
+      "app": {
+        "meanBpm": 68.70494132505394,
+        "sdnnMs": 53.13607115988522,
+        "rmssdMs": 25.24396151395219
+      },
+      "reference": {
+        "meanBpm": 68.70494132505394,
+        "sdnnMs": 53.136071159885255,
+        "rmssdMs": 25.24396151395219
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -3.552713678800501e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr006-005min",
+      "record": "nsr006",
+      "startMinute": 5,
+      "total": 376,
+      "accepted": 376,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.4921875,
+      "app": {
+        "meanBpm": 75.32750749967393,
+        "sdnnMs": 29.43210147933761,
+        "rmssdMs": 21.86011398262446
+      },
+      "reference": {
+        "meanBpm": 75.32750749967393,
+        "sdnnMs": 29.432101479337604,
+        "rmssdMs": 21.86011398262446
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr006-060min",
+      "record": "nsr006",
+      "startMinute": 60,
+      "total": 352,
+      "accepted": 352,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.2734375,
+      "app": {
+        "meanBpm": 70.5709139321795,
+        "sdnnMs": 53.049972448305816,
+        "rmssdMs": 28.661005112021787
+      },
+      "reference": {
+        "meanBpm": 70.5709139321795,
+        "sdnnMs": 53.04997244830583,
+        "rmssdMs": 28.661005112021787
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr006-360min",
+      "record": "nsr006",
+      "startMinute": 360,
+      "total": 320,
+      "accepted": 320,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.78125,
+      "app": {
+        "meanBpm": 64.04670071927447,
+        "sdnnMs": 32.48546605597076,
+        "rmssdMs": 19.877177541345954
+      },
+      "reference": {
+        "meanBpm": 64.04670071927447,
+        "sdnnMs": 32.48546605597076,
+        "rmssdMs": 19.877177541345954
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr007-005min",
+      "record": "nsr007",
+      "startMinute": 5,
+      "total": 396,
+      "accepted": 391,
+      "rejected": 5,
+      "rejectionFraction": 0.012626262626262626,
+      "quality": "usable",
+      "durationSeconds": 299.328125,
+      "app": {
+        "meanBpm": 85.47421154503017,
+        "sdnnMs": 59.011460365459676,
+        "rmssdMs": 16.94879248083596
+      },
+      "reference": {
+        "meanBpm": 85.47421154503017,
+        "sdnnMs": 59.011460365459754,
+        "rmssdMs": 16.94879248083596
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -7.815970093361102e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr007-060min",
+      "record": "nsr007",
+      "startMinute": 60,
+      "total": 372,
+      "accepted": 371,
+      "rejected": 1,
+      "rejectionFraction": 0.002688172043010753,
+      "quality": "usable",
+      "durationSeconds": 299.7890625,
+      "app": {
+        "meanBpm": 74.85498108448928,
+        "sdnnMs": 16.633218426338136,
+        "rmssdMs": 14.658226319418759
+      },
+      "reference": {
+        "meanBpm": 74.85498108448928,
+        "sdnnMs": 16.63321842633813,
+        "rmssdMs": 14.658226319418759
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr007-360min",
+      "record": "nsr007",
+      "startMinute": 360,
+      "total": 375,
+      "accepted": 375,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.421875,
+      "app": {
+        "meanBpm": 75.14481031153785,
+        "sdnnMs": 46.07897896578188,
+        "rmssdMs": 17.907522545565026
+      },
+      "reference": {
+        "meanBpm": 75.14481031153785,
+        "sdnnMs": 46.07897896578185,
+        "rmssdMs": 17.907522545565026
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr008-005min",
+      "record": "nsr008",
+      "startMinute": 5,
+      "total": 386,
+      "accepted": 386,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.15625,
+      "app": {
+        "meanBpm": 77.41773738639925,
+        "sdnnMs": 51.52811221409986,
+        "rmssdMs": 20.596940771771038
+      },
+      "reference": {
+        "meanBpm": 77.41773738639925,
+        "sdnnMs": 51.52811221409985,
+        "rmssdMs": 20.596940771771038
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr008-060min",
+      "record": "nsr008",
+      "startMinute": 60,
+      "total": 441,
+      "accepted": 441,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.015625,
+      "app": {
+        "meanBpm": 88.49035899043737,
+        "sdnnMs": 64.95893956013484,
+        "rmssdMs": 13.945615885100692
+      },
+      "reference": {
+        "meanBpm": 88.49035899043737,
+        "sdnnMs": 64.95893956013482,
+        "rmssdMs": 13.945615885100692
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr008-360min",
+      "record": "nsr008",
+      "startMinute": 360,
+      "total": 367,
+      "accepted": 367,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.203125,
+      "app": {
+        "meanBpm": 73.59548801503996,
+        "sdnnMs": 96.2739004577991,
+        "rmssdMs": 31.337927018643395
+      },
+      "reference": {
+        "meanBpm": 73.59548801503996,
+        "sdnnMs": 96.27390045779907,
+        "rmssdMs": 31.337927018643395
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr009-005min",
+      "record": "nsr009",
+      "startMinute": 5,
+      "total": 357,
+      "accepted": 357,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.5859375,
+      "app": {
+        "meanBpm": 71.4986830782069,
+        "sdnnMs": 97.76297210804853,
+        "rmssdMs": 31.955261502774064
+      },
+      "reference": {
+        "meanBpm": 71.4986830782069,
+        "sdnnMs": 97.76297210804856,
+        "rmssdMs": 31.955261502774064
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr009-060min",
+      "record": "nsr009",
+      "startMinute": 60,
+      "total": 386,
+      "accepted": 386,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.859375,
+      "app": {
+        "meanBpm": 77.49464108328542,
+        "sdnnMs": 53.21065794480131,
+        "rmssdMs": 28.047105335396115
+      },
+      "reference": {
+        "meanBpm": 77.49464108328542,
+        "sdnnMs": 53.210657944801305,
+        "rmssdMs": 28.047105335396115
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr009-360min",
+      "record": "nsr009",
+      "startMinute": 360,
+      "total": 537,
+      "accepted": 537,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.234375,
+      "app": {
+        "meanBpm": 107.67479504986684,
+        "sdnnMs": 10.04424260398012,
+        "rmssdMs": 11.854007982416812
+      },
+      "reference": {
+        "meanBpm": 107.67479504986684,
+        "sdnnMs": 10.044242603980107,
+        "rmssdMs": 11.854007982416812
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.2434497875801753e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr010-005min",
+      "record": "nsr010",
+      "startMinute": 5,
+      "total": 153,
+      "accepted": 153,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 146.5234375,
+      "app": {
+        "meanBpm": 62.65209277525993,
+        "sdnnMs": 103.59265218151,
+        "rmssdMs": 34.089254190045764
+      },
+      "reference": {
+        "meanBpm": 62.65209277525993,
+        "sdnnMs": 103.59265218151,
+        "rmssdMs": 34.089254190045764
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr010-060min",
+      "record": "nsr010",
+      "startMinute": 60,
+      "total": 398,
+      "accepted": 398,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.4921875,
+      "app": {
+        "meanBpm": 79.73496804486761,
+        "sdnnMs": 90.84709441605027,
+        "rmssdMs": 25.383622908264936
+      },
+      "reference": {
+        "meanBpm": 79.73496804486761,
+        "sdnnMs": 90.84709441605028,
+        "rmssdMs": 25.383622908264936
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr010-360min",
+      "record": "nsr010",
+      "startMinute": 360,
+      "total": 325,
+      "accepted": 323,
+      "rejected": 2,
+      "rejectionFraction": 0.006153846153846154,
+      "quality": "usable",
+      "durationSeconds": 299.4609375,
+      "app": {
+        "meanBpm": 65.1154976900462,
+        "sdnnMs": 47.299684195740916,
+        "rmssdMs": 25.06441273649844
+      },
+      "reference": {
+        "meanBpm": 65.1154976900462,
+        "sdnnMs": 47.29968419574095,
+        "rmssdMs": 25.06441273649844
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -3.552713678800501e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr011-005min",
+      "record": "nsr011",
+      "startMinute": 5,
+      "total": 390,
+      "accepted": 388,
+      "rejected": 2,
+      "rejectionFraction": 0.005128205128205128,
+      "quality": "usable",
+      "durationSeconds": 299.65625,
+      "app": {
+        "meanBpm": 78.05532271584242,
+        "sdnnMs": 47.533949094366605,
+        "rmssdMs": 24.785169288533606
+      },
+      "reference": {
+        "meanBpm": 78.05532271584242,
+        "sdnnMs": 47.533949094366584,
+        "rmssdMs": 24.785169288533606
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.1316282072803006e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr011-060min",
+      "record": "nsr011",
+      "startMinute": 60,
+      "total": 396,
+      "accepted": 394,
+      "rejected": 2,
+      "rejectionFraction": 0.005050505050505051,
+      "quality": "usable",
+      "durationSeconds": 299.5859375,
+      "app": {
+        "meanBpm": 79.32677939441604,
+        "sdnnMs": 54.04543259016526,
+        "rmssdMs": 21.402688516478914
+      },
+      "reference": {
+        "meanBpm": 79.32677939441604,
+        "sdnnMs": 54.045432590165305,
+        "rmssdMs": 21.402688516478914
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -4.263256414560601e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr011-360min",
+      "record": "nsr011",
+      "startMinute": 360,
+      "total": 463,
+      "accepted": 461,
+      "rejected": 2,
+      "rejectionFraction": 0.004319654427645789,
+      "quality": "usable",
+      "durationSeconds": 299.4609375,
+      "app": {
+        "meanBpm": 92.75556719937123,
+        "sdnnMs": 34.364651148231125,
+        "rmssdMs": 24.573071172840166
+      },
+      "reference": {
+        "meanBpm": 92.75556719937123,
+        "sdnnMs": 34.36465114823113,
+        "rmssdMs": 24.573071172840166
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr012-005min",
+      "record": "nsr012",
+      "startMinute": 5,
+      "total": 171,
+      "accepted": 171,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 148.125,
+      "app": {
+        "meanBpm": 69.26582278481013,
+        "sdnnMs": 24.283306487677038,
+        "rmssdMs": 13.988264021345978
+      },
+      "reference": {
+        "meanBpm": 69.26582278481013,
+        "sdnnMs": 24.28330648767705,
+        "rmssdMs": 13.988264021345978
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.0658141036401503e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr012-060min",
+      "record": "nsr012",
+      "startMinute": 60,
+      "total": 560,
+      "accepted": 556,
+      "rejected": 4,
+      "rejectionFraction": 0.007142857142857143,
+      "quality": "usable",
+      "durationSeconds": 299.4375,
+      "app": {
+        "meanBpm": 112.19632675582648,
+        "sdnnMs": 8.982546994560682,
+        "rmssdMs": 12.314614781987792
+      },
+      "reference": {
+        "meanBpm": 112.19632675582648,
+        "sdnnMs": 8.982546994560677,
+        "rmssdMs": 12.314614781987792
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 5.329070518200751e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr012-360min",
+      "record": "nsr012",
+      "startMinute": 360,
+      "total": 318,
+      "accepted": 318,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.71875,
+      "app": {
+        "meanBpm": 63.872790040799245,
+        "sdnnMs": 20.13597769416817,
+        "rmssdMs": 13.424506317694407
+      },
+      "reference": {
+        "meanBpm": 63.872790040799245,
+        "sdnnMs": 20.13597769416816,
+        "rmssdMs": 13.424506317694407
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr013-005min",
+      "record": "nsr013",
+      "startMinute": 5,
+      "total": 232,
+      "accepted": 232,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 147.734375,
+      "app": {
+        "meanBpm": 94.22316234796403,
+        "sdnnMs": 40.480821536385484,
+        "rmssdMs": 14.039558607672408
+      },
+      "reference": {
+        "meanBpm": 94.22316234796403,
+        "sdnnMs": 40.4808215363855,
+        "rmssdMs": 14.039558607672408
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr013-060min",
+      "record": "nsr013",
+      "startMinute": 60,
+      "total": 693,
+      "accepted": 693,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.546875,
+      "app": {
+        "meanBpm": 138.80966042459966,
+        "sdnnMs": 14.593635683815128,
+        "rmssdMs": 21.05675411218377
+      },
+      "reference": {
+        "meanBpm": 138.80966042459966,
+        "sdnnMs": 14.593635683815117,
+        "rmssdMs": 21.05675411218377
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.0658141036401503e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr013-360min",
+      "record": "nsr013",
+      "startMinute": 360,
+      "total": 427,
+      "accepted": 427,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.0078125,
+      "app": {
+        "meanBpm": 85.68337992840907,
+        "sdnnMs": 28.37936073086951,
+        "rmssdMs": 17.02484521750974
+      },
+      "reference": {
+        "meanBpm": 85.68337992840907,
+        "sdnnMs": 28.37936073086954,
+        "rmssdMs": 17.02484521750974
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr014-005min",
+      "record": "nsr014",
+      "startMinute": 5,
+      "total": 180,
+      "accepted": 180,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 148.375,
+      "app": {
+        "meanBpm": 72.78854254422914,
+        "sdnnMs": 71.88073479941727,
+        "rmssdMs": 42.7629259734907
+      },
+      "reference": {
+        "meanBpm": 72.78854254422914,
+        "sdnnMs": 71.88073479941728,
+        "rmssdMs": 42.7629259734907
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr014-060min",
+      "record": "nsr014",
+      "startMinute": 60,
+      "total": 414,
+      "accepted": 414,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.984375,
+      "app": {
+        "meanBpm": 83.08126469819703,
+        "sdnnMs": 45.871120778668036,
+        "rmssdMs": 27.397069468854415
+      },
+      "reference": {
+        "meanBpm": 83.08126469819703,
+        "sdnnMs": 45.871120778668036,
+        "rmssdMs": 27.397069468854415
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr014-360min",
+      "record": "nsr014",
+      "startMinute": 360,
+      "total": 474,
+      "accepted": 474,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.0859375,
+      "app": {
+        "meanBpm": 95.08972651046156,
+        "sdnnMs": 30.41932079669004,
+        "rmssdMs": 19.301135157809274
+      },
+      "reference": {
+        "meanBpm": 95.08972651046156,
+        "sdnnMs": 30.41932079669004,
+        "rmssdMs": 19.301135157809274
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr015-005min",
+      "record": "nsr015",
+      "startMinute": 5,
+      "total": 408,
+      "accepted": 408,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.5,
+      "app": {
+        "meanBpm": 81.73622704507513,
+        "sdnnMs": 48.42556731420294,
+        "rmssdMs": 21.710259584761186
+      },
+      "reference": {
+        "meanBpm": 81.73622704507513,
+        "sdnnMs": 48.42556731420283,
+        "rmssdMs": 21.710259584761186
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.0658141036401503e-13,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr015-060min",
+      "record": "nsr015",
+      "startMinute": 60,
+      "total": 411,
+      "accepted": 410,
+      "rejected": 1,
+      "rejectionFraction": 0.0024330900243309003,
+      "quality": "usable",
+      "durationSeconds": 299.25,
+      "app": {
+        "meanBpm": 83.64679630219956,
+        "sdnnMs": 25.159917555773557,
+        "rmssdMs": 17.808522087643276
+      },
+      "reference": {
+        "meanBpm": 83.64679630219956,
+        "sdnnMs": 25.159917555773553,
+        "rmssdMs": 17.808522087643276
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 3.552713678800501e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr015-360min",
+      "record": "nsr015",
+      "startMinute": 360,
+      "total": 371,
+      "accepted": 371,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 291.421875,
+      "app": {
+        "meanBpm": 76.384108090719,
+        "sdnnMs": 19.91397056234749,
+        "rmssdMs": 16.746098022718204
+      },
+      "reference": {
+        "meanBpm": 76.384108090719,
+        "sdnnMs": 19.913970562347494,
+        "rmssdMs": 16.746098022718204
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -3.552713678800501e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr016-005min",
+      "record": "nsr016",
+      "startMinute": 5,
+      "total": 251,
+      "accepted": 249,
+      "rejected": 2,
+      "rejectionFraction": 0.00796812749003984,
+      "quality": "usable",
+      "durationSeconds": 199.1171875,
+      "app": {
+        "meanBpm": 80.5356917245736,
+        "sdnnMs": 79.91194444180394,
+        "rmssdMs": 17.125025035587896
+      },
+      "reference": {
+        "meanBpm": 80.5356917245736,
+        "sdnnMs": 79.91194444180405,
+        "rmssdMs": 17.125025035587896
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.1368683772161603e-13,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr016-060min",
+      "record": "nsr016",
+      "startMinute": 60,
+      "total": 393,
+      "accepted": 385,
+      "rejected": 8,
+      "rejectionFraction": 0.020356234096692113,
+      "quality": "usable",
+      "durationSeconds": 299.671875,
+      "app": {
+        "meanBpm": 95.39295392953929,
+        "sdnnMs": 67.38071094933177,
+        "rmssdMs": 17.230701568591968
+      },
+      "reference": {
+        "meanBpm": 95.39295392953929,
+        "sdnnMs": 67.38071094933181,
+        "rmssdMs": 17.230701568591968
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -4.263256414560601e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr016-360min",
+      "record": "nsr016",
+      "startMinute": 360,
+      "total": 162,
+      "accepted": 153,
+      "rejected": 9,
+      "rejectionFraction": 0.05555555555555555,
+      "quality": "insufficient",
+      "durationSeconds": 299.5,
+      "app": {
+        "meanBpm": 86.05199560600514,
+        "sdnnMs": 35.52304369592444,
+        "rmssdMs": 14.343182711560319
+      },
+      "reference": {
+        "meanBpm": 86.05199560600514,
+        "sdnnMs": 35.52304369592445,
+        "rmssdMs": 14.343182711560319
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr017-005min",
+      "record": "nsr017",
+      "startMinute": 5,
+      "total": 365,
+      "accepted": 361,
+      "rejected": 4,
+      "rejectionFraction": 0.010958904109589041,
+      "quality": "usable",
+      "durationSeconds": 298.625,
+      "app": {
+        "meanBpm": 73.30336840992015,
+        "sdnnMs": 37.77369759598864,
+        "rmssdMs": 38.87656516298998
+      },
+      "reference": {
+        "meanBpm": 73.30336840992015,
+        "sdnnMs": 37.77369759598861,
+        "rmssdMs": 38.87656516298998
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr017-060min",
+      "record": "nsr017",
+      "startMinute": 60,
+      "total": 314,
+      "accepted": 308,
+      "rejected": 6,
+      "rejectionFraction": 0.01910828025477707,
+      "quality": "usable",
+      "durationSeconds": 299.578125,
+      "app": {
+        "meanBpm": 62.912311497646215,
+        "sdnnMs": 68.67651244867584,
+        "rmssdMs": 75.6906399256068
+      },
+      "reference": {
+        "meanBpm": 62.912311497646215,
+        "sdnnMs": 68.67651244867582,
+        "rmssdMs": 75.6906399256068
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr017-360min",
+      "record": "nsr017",
+      "startMinute": 360,
+      "total": 303,
+      "accepted": 293,
+      "rejected": 10,
+      "rejectionFraction": 0.033003300330033,
+      "quality": "usable",
+      "durationSeconds": 299.2421875,
+      "app": {
+        "meanBpm": 60.664815463834145,
+        "sdnnMs": 85.43556451658014,
+        "rmssdMs": 96.93521928486507
+      },
+      "reference": {
+        "meanBpm": 60.664815463834145,
+        "sdnnMs": 85.4355645165802,
+        "rmssdMs": 96.93521928486507
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -5.684341886080802e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr018-005min",
+      "record": "nsr018",
+      "startMinute": 5,
+      "total": 334,
+      "accepted": 330,
+      "rejected": 4,
+      "rejectionFraction": 0.011976047904191617,
+      "quality": "usable",
+      "durationSeconds": 298.9765625,
+      "app": {
+        "meanBpm": 67.04761904761905,
+        "sdnnMs": 105.17773739448664,
+        "rmssdMs": 48.63961604638659
+      },
+      "reference": {
+        "meanBpm": 67.04761904761905,
+        "sdnnMs": 105.17773739448666,
+        "rmssdMs": 48.63961604638659
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr018-060min",
+      "record": "nsr018",
+      "startMinute": 60,
+      "total": 401,
+      "accepted": 391,
+      "rejected": 10,
+      "rejectionFraction": 0.02493765586034913,
+      "quality": "usable",
+      "durationSeconds": 299.3984375,
+      "app": {
+        "meanBpm": 80.37902513450574,
+        "sdnnMs": 47.565814189238154,
+        "rmssdMs": 19.465188603507798
+      },
+      "reference": {
+        "meanBpm": 80.37902513450574,
+        "sdnnMs": 47.565814189238154,
+        "rmssdMs": 19.465188603507798
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr018-360min",
+      "record": "nsr018",
+      "startMinute": 360,
+      "total": 410,
+      "accepted": 409,
+      "rejected": 1,
+      "rejectionFraction": 0.0024390243902439024,
+      "quality": "usable",
+      "durationSeconds": 299.7265625,
+      "app": {
+        "meanBpm": 83.18864376704892,
+        "sdnnMs": 38.3884895538534,
+        "rmssdMs": 17.03465374943154
+      },
+      "reference": {
+        "meanBpm": 83.18864376704892,
+        "sdnnMs": 38.38848955385339,
+        "rmssdMs": 17.03465374943154
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr019-005min",
+      "record": "nsr019",
+      "startMinute": 5,
+      "total": 503,
+      "accepted": 503,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.0078125,
+      "app": {
+        "meanBpm": 100.93381757374651,
+        "sdnnMs": 33.937617299126934,
+        "rmssdMs": 15.114770657189023
+      },
+      "reference": {
+        "meanBpm": 100.93381757374651,
+        "sdnnMs": 33.937617299126934,
+        "rmssdMs": 15.114770657189023
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr019-060min",
+      "record": "nsr019",
+      "startMinute": 60,
+      "total": 525,
+      "accepted": 525,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.6796875,
+      "app": {
+        "meanBpm": 105.11222920305534,
+        "sdnnMs": 14.891376046421405,
+        "rmssdMs": 10.7167437003561
+      },
+      "reference": {
+        "meanBpm": 105.11222920305534,
+        "sdnnMs": 14.89137604642144,
+        "rmssdMs": 10.7167437003561
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -3.552713678800501e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr019-360min",
+      "record": "nsr019",
+      "startMinute": 360,
+      "total": 444,
+      "accepted": 444,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.3828125,
+      "app": {
+        "meanBpm": 88.98306411628089,
+        "sdnnMs": 30.700066192511997,
+        "rmssdMs": 10.828117187471733
+      },
+      "reference": {
+        "meanBpm": 88.98306411628089,
+        "sdnnMs": 30.70006619251201,
+        "rmssdMs": 10.828117187471733
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr020-005min",
+      "record": "nsr020",
+      "startMinute": 5,
+      "total": 455,
+      "accepted": 455,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.96875,
+      "app": {
+        "meanBpm": 91.31389150203826,
+        "sdnnMs": 41.88093553018023,
+        "rmssdMs": 19.577656872301688
+      },
+      "reference": {
+        "meanBpm": 91.31389150203826,
+        "sdnnMs": 41.88093553018025,
+        "rmssdMs": 19.577656872301688
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.1316282072803006e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr020-060min",
+      "record": "nsr020",
+      "startMinute": 60,
+      "total": 548,
+      "accepted": 546,
+      "rejected": 2,
+      "rejectionFraction": 0.0036496350364963502,
+      "quality": "usable",
+      "durationSeconds": 299.53125,
+      "app": {
+        "meanBpm": 109.78897208985705,
+        "sdnnMs": 32.93677642280796,
+        "rmssdMs": 16.977456744503545
+      },
+      "reference": {
+        "meanBpm": 109.78897208985705,
+        "sdnnMs": 32.93677642280795,
+        "rmssdMs": 16.977456744503545
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr020-360min",
+      "record": "nsr020",
+      "startMinute": 360,
+      "total": 514,
+      "accepted": 514,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.1484375,
+      "app": {
+        "meanBpm": 103.09263273354051,
+        "sdnnMs": 27.086347237929523,
+        "rmssdMs": 17.706048829249347
+      },
+      "reference": {
+        "meanBpm": 103.09263273354051,
+        "sdnnMs": 27.086347237929527,
+        "rmssdMs": 17.706048829249347
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -3.552713678800501e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr021-005min",
+      "record": "nsr021",
+      "startMinute": 5,
+      "total": 398,
+      "accepted": 398,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.3515625,
+      "app": {
+        "meanBpm": 79.77242477229429,
+        "sdnnMs": 48.32702688719301,
+        "rmssdMs": 23.49319055304028
+      },
+      "reference": {
+        "meanBpm": 79.77242477229429,
+        "sdnnMs": 48.32702688719298,
+        "rmssdMs": 23.49319055304028
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr021-060min",
+      "record": "nsr021",
+      "startMinute": 60,
+      "total": 379,
+      "accepted": 379,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.8203125,
+      "app": {
+        "meanBpm": 75.84542825129635,
+        "sdnnMs": 32.517738902621154,
+        "rmssdMs": 30.85219269191105
+      },
+      "reference": {
+        "meanBpm": 75.84542825129635,
+        "sdnnMs": 32.517738902621126,
+        "rmssdMs": 30.85219269191105
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr021-360min",
+      "record": "nsr021",
+      "startMinute": 360,
+      "total": 364,
+      "accepted": 364,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.7890625,
+      "app": {
+        "meanBpm": 73.09504510393515,
+        "sdnnMs": 36.96204275464122,
+        "rmssdMs": 27.72616661355559
+      },
+      "reference": {
+        "meanBpm": 73.09504510393515,
+        "sdnnMs": 36.96204275464122,
+        "rmssdMs": 27.72616661355559
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr022-005min",
+      "record": "nsr022",
+      "startMinute": 5,
+      "total": 151,
+      "accepted": 151,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 149.1171875,
+      "app": {
+        "meanBpm": 60.75758369570912,
+        "sdnnMs": 88.6190477180074,
+        "rmssdMs": 35.556174378837966
+      },
+      "reference": {
+        "meanBpm": 60.75758369570912,
+        "sdnnMs": 88.61904771800737,
+        "rmssdMs": 35.556174378837966
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr022-060min",
+      "record": "nsr022",
+      "startMinute": 60,
+      "total": 292,
+      "accepted": 292,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.9296875,
+      "app": {
+        "meanBpm": 58.60910017510388,
+        "sdnnMs": 67.62968604311092,
+        "rmssdMs": 40.16120230169746
+      },
+      "reference": {
+        "meanBpm": 58.60910017510388,
+        "sdnnMs": 67.62968604311091,
+        "rmssdMs": 40.16120230169746
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr022-360min",
+      "record": "nsr022",
+      "startMinute": 360,
+      "total": 309,
+      "accepted": 309,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.2109375,
+      "app": {
+        "meanBpm": 62.170757905216,
+        "sdnnMs": 29.89184789343457,
+        "rmssdMs": 27.176552832236545
+      },
+      "reference": {
+        "meanBpm": 62.170757905216,
+        "sdnnMs": 29.89184789343457,
+        "rmssdMs": 27.176552832236545
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr023-005min",
+      "record": "nsr023",
+      "startMinute": 5,
+      "total": 214,
+      "accepted": 214,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 148.0390625,
+      "app": {
+        "meanBpm": 86.73386458388306,
+        "sdnnMs": 43.956981481782684,
+        "rmssdMs": 11.543212882225044
+      },
+      "reference": {
+        "meanBpm": 86.73386458388306,
+        "sdnnMs": 43.95698148178265,
+        "rmssdMs": 11.543212882225044
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 3.552713678800501e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr023-060min",
+      "record": "nsr023",
+      "startMinute": 60,
+      "total": 454,
+      "accepted": 454,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.0390625,
+      "app": {
+        "meanBpm": 91.09177835253546,
+        "sdnnMs": 21.192013336639263,
+        "rmssdMs": 9.73236956322156
+      },
+      "reference": {
+        "meanBpm": 91.09177835253546,
+        "sdnnMs": 21.19201333663928,
+        "rmssdMs": 9.73236956322156
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.7763568394002505e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr023-360min",
+      "record": "nsr023",
+      "startMinute": 360,
+      "total": 375,
+      "accepted": 375,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.921875,
+      "app": {
+        "meanBpm": 75.2705033714913,
+        "sdnnMs": 26.703972110980246,
+        "rmssdMs": 14.185209934966213
+      },
+      "reference": {
+        "meanBpm": 75.2705033714913,
+        "sdnnMs": 26.703972110980246,
+        "rmssdMs": 14.185209934966213
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr024-005min",
+      "record": "nsr024",
+      "startMinute": 5,
+      "total": 346,
+      "accepted": 209,
+      "rejected": 137,
+      "rejectionFraction": 0.3959537572254335,
+      "quality": "insufficient",
+      "durationSeconds": 298.5234375,
+      "app": {
+        "meanBpm": 69.13256955810148,
+        "sdnnMs": 95.0667382809676,
+        "rmssdMs": 59.47728836818852
+      },
+      "reference": {
+        "meanBpm": 69.13256955810148,
+        "sdnnMs": 95.06673828096761,
+        "rmssdMs": 59.47728836818852
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr024-060min",
+      "record": "nsr024",
+      "startMinute": 60,
+      "total": 463,
+      "accepted": 430,
+      "rejected": 33,
+      "rejectionFraction": 0.07127429805615551,
+      "quality": "insufficient",
+      "durationSeconds": 299.3359375,
+      "app": {
+        "meanBpm": 93.22756401208254,
+        "sdnnMs": 56.38118296168312,
+        "rmssdMs": 29.211614719066667
+      },
+      "reference": {
+        "meanBpm": 93.22756401208254,
+        "sdnnMs": 56.38118296168311,
+        "rmssdMs": 29.211614719066667
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr024-360min",
+      "record": "nsr024",
+      "startMinute": 360,
+      "total": 350,
+      "accepted": 322,
+      "rejected": 28,
+      "rejectionFraction": 0.08,
+      "quality": "insufficient",
+      "durationSeconds": 298.7109375,
+      "app": {
+        "meanBpm": 70.42861618204084,
+        "sdnnMs": 89.60221584144918,
+        "rmssdMs": 39.4135001363643
+      },
+      "reference": {
+        "meanBpm": 70.42861618204084,
+        "sdnnMs": 89.60221584144918,
+        "rmssdMs": 39.4135001363643
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr025-005min",
+      "record": "nsr025",
+      "startMinute": 5,
+      "total": 221,
+      "accepted": 219,
+      "rejected": 2,
+      "rejectionFraction": 0.00904977375565611,
+      "quality": "usable",
+      "durationSeconds": 148.7734375,
+      "app": {
+        "meanBpm": 101.7741740288031,
+        "sdnnMs": 23.48773817834443,
+        "rmssdMs": 16.0002678742767
+      },
+      "reference": {
+        "meanBpm": 101.7741740288031,
+        "sdnnMs": 23.48773817834442,
+        "rmssdMs": 16.0002678742767
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.0658141036401503e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr025-060min",
+      "record": "nsr025",
+      "startMinute": 60,
+      "total": 457,
+      "accepted": 456,
+      "rejected": 1,
+      "rejectionFraction": 0.002188183807439825,
+      "quality": "usable",
+      "durationSeconds": 299.109375,
+      "app": {
+        "meanBpm": 93.0414452709883,
+        "sdnnMs": 33.9357606433599,
+        "rmssdMs": 22.260748823620602
+      },
+      "reference": {
+        "meanBpm": 93.0414452709883,
+        "sdnnMs": 33.93576064335992,
+        "rmssdMs": 22.260748823620602
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.1316282072803006e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr025-360min",
+      "record": "nsr025",
+      "startMinute": 360,
+      "total": 458,
+      "accepted": 454,
+      "rejected": 4,
+      "rejectionFraction": 0.008733624454148471,
+      "quality": "usable",
+      "durationSeconds": 299.0546875,
+      "app": {
+        "meanBpm": 96.42744544926575,
+        "sdnnMs": 67.64917840199595,
+        "rmssdMs": 19.193256013216956
+      },
+      "reference": {
+        "meanBpm": 96.42744544926575,
+        "sdnnMs": 67.64917840199602,
+        "rmssdMs": 19.193256013216956
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -7.105427357601002e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr026-005min",
+      "record": "nsr026",
+      "startMinute": 5,
+      "total": 209,
+      "accepted": 208,
+      "rejected": 1,
+      "rejectionFraction": 0.004784688995215311,
+      "quality": "usable",
+      "durationSeconds": 147.921875,
+      "app": {
+        "meanBpm": 93.02043906131719,
+        "sdnnMs": 18.24684943992574,
+        "rmssdMs": 11.404826433974245
+      },
+      "reference": {
+        "meanBpm": 93.02043906131719,
+        "sdnnMs": 18.24684943992574,
+        "rmssdMs": 11.404826433974245
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr026-060min",
+      "record": "nsr026",
+      "startMinute": 60,
+      "total": 477,
+      "accepted": 477,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.5625,
+      "app": {
+        "meanBpm": 95.53932818693929,
+        "sdnnMs": 39.35523039414471,
+        "rmssdMs": 14.006585265637424
+      },
+      "reference": {
+        "meanBpm": 95.53932818693929,
+        "sdnnMs": 39.3552303941447,
+        "rmssdMs": 14.006585265637424
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr026-360min",
+      "record": "nsr026",
+      "startMinute": 360,
+      "total": 439,
+      "accepted": 439,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.3046875,
+      "app": {
+        "meanBpm": 88.00396752890815,
+        "sdnnMs": 15.410749543119834,
+        "rmssdMs": 12.049994108687622
+      },
+      "reference": {
+        "meanBpm": 88.00396752890815,
+        "sdnnMs": 15.410749543119824,
+        "rmssdMs": 12.049994108687622
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.0658141036401503e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr027-005min",
+      "record": "nsr027",
+      "startMinute": 5,
+      "total": 158,
+      "accepted": 158,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 115.1171875,
+      "app": {
+        "meanBpm": 82.35086528673227,
+        "sdnnMs": 24.167254744965483,
+        "rmssdMs": 13.152860368293826
+      },
+      "reference": {
+        "meanBpm": 82.35086528673227,
+        "sdnnMs": 24.16725474496548,
+        "rmssdMs": 13.152860368293826
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 3.552713678800501e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr027-060min",
+      "record": "nsr027",
+      "startMinute": 60,
+      "total": 259,
+      "accepted": 245,
+      "rejected": 14,
+      "rejectionFraction": 0.05405405405405406,
+      "quality": "insufficient",
+      "durationSeconds": 299.4765625,
+      "app": {
+        "meanBpm": 110.6953759265796,
+        "sdnnMs": 38.069137935228895,
+        "rmssdMs": 10.657319769712883
+      },
+      "reference": {
+        "meanBpm": 110.6953759265796,
+        "sdnnMs": 38.06913793522887,
+        "rmssdMs": 10.657319769712883
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.1316282072803006e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr027-360min",
+      "record": "nsr027",
+      "startMinute": 360,
+      "total": 342,
+      "accepted": 342,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.3203125,
+      "app": {
+        "meanBpm": 68.55532064834391,
+        "sdnnMs": 34.82249617951845,
+        "rmssdMs": 18.634326720635183
+      },
+      "reference": {
+        "meanBpm": 68.55532064834391,
+        "sdnnMs": 34.822496179518446,
+        "rmssdMs": 18.634326720635183
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr028-005min",
+      "record": "nsr028",
+      "startMinute": 5,
+      "total": 408,
+      "accepted": 404,
+      "rejected": 4,
+      "rejectionFraction": 0.00980392156862745,
+      "quality": "usable",
+      "durationSeconds": 253.2734375,
+      "app": {
+        "meanBpm": 96.63085116322527,
+        "sdnnMs": 67.33939400675843,
+        "rmssdMs": 91.29387321516808
+      },
+      "reference": {
+        "meanBpm": 96.63085116322527,
+        "sdnnMs": 67.33939400675847,
+        "rmssdMs": 91.29387321516808
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -4.263256414560601e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr028-060min",
+      "record": "nsr028",
+      "startMinute": 60,
+      "total": 443,
+      "accepted": 437,
+      "rejected": 6,
+      "rejectionFraction": 0.013544018058690745,
+      "quality": "usable",
+      "durationSeconds": 299.6953125,
+      "app": {
+        "meanBpm": 88.64425134042946,
+        "sdnnMs": 29.609674134436304,
+        "rmssdMs": 13.794722435090925
+      },
+      "reference": {
+        "meanBpm": 88.64425134042946,
+        "sdnnMs": 29.6096741344363,
+        "rmssdMs": 13.794722435090925
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 3.552713678800501e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr028-360min",
+      "record": "nsr028",
+      "startMinute": 360,
+      "total": 353,
+      "accepted": 353,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.125,
+      "app": {
+        "meanBpm": 70.80651901379022,
+        "sdnnMs": 42.952216613198736,
+        "rmssdMs": 21.093421188514668
+      },
+      "reference": {
+        "meanBpm": 70.80651901379022,
+        "sdnnMs": 42.952216613198765,
+        "rmssdMs": 21.093421188514668
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr029-005min",
+      "record": "nsr029",
+      "startMinute": 5,
+      "total": 244,
+      "accepted": 244,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 149.3515625,
+      "app": {
+        "meanBpm": 98.02374849610294,
+        "sdnnMs": 42.518153141697034,
+        "rmssdMs": 12.028130608117204
+      },
+      "reference": {
+        "meanBpm": 98.02374849610294,
+        "sdnnMs": 42.518153141697006,
+        "rmssdMs": 12.028130608117204
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr029-060min",
+      "record": "nsr029",
+      "startMinute": 60,
+      "total": 464,
+      "accepted": 464,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.0703125,
+      "app": {
+        "meanBpm": 93.40078106570913,
+        "sdnnMs": 33.43714522595386,
+        "rmssdMs": 14.850719845418464
+      },
+      "reference": {
+        "meanBpm": 93.40078106570913,
+        "sdnnMs": 33.43714522595384,
+        "rmssdMs": 14.850719845418464
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.1316282072803006e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr029-360min",
+      "record": "nsr029",
+      "startMinute": 360,
+      "total": 423,
+      "accepted": 423,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.4375,
+      "app": {
+        "meanBpm": 84.7589229805886,
+        "sdnnMs": 31.61497816396138,
+        "rmssdMs": 15.363631503839905
+      },
+      "reference": {
+        "meanBpm": 84.7589229805886,
+        "sdnnMs": 31.614978163961375,
+        "rmssdMs": 15.363631503839905
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 3.552713678800501e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr030-005min",
+      "record": "nsr030",
+      "startMinute": 5,
+      "total": 396,
+      "accepted": 395,
+      "rejected": 1,
+      "rejectionFraction": 0.0025252525252525255,
+      "quality": "usable",
+      "durationSeconds": 299.6875,
+      "app": {
+        "meanBpm": 80.40286244367877,
+        "sdnnMs": 44.156665058313415,
+        "rmssdMs": 15.886215070871659
+      },
+      "reference": {
+        "meanBpm": 80.40286244367877,
+        "sdnnMs": 44.15666505831343,
+        "rmssdMs": 15.886215070871659
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr030-060min",
+      "record": "nsr030",
+      "startMinute": 60,
+      "total": 479,
+      "accepted": 479,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.609375,
+      "app": {
+        "meanBpm": 95.92490221642764,
+        "sdnnMs": 21.104344050941837,
+        "rmssdMs": 13.460688674023142
+      },
+      "reference": {
+        "meanBpm": 95.92490221642764,
+        "sdnnMs": 21.1043440509418,
+        "rmssdMs": 13.460688674023142
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 3.552713678800501e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr030-360min",
+      "record": "nsr030",
+      "startMinute": 360,
+      "total": 354,
+      "accepted": 354,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.546875,
+      "app": {
+        "meanBpm": 70.90709926451412,
+        "sdnnMs": 57.83573246357027,
+        "rmssdMs": 21.928209516733766
+      },
+      "reference": {
+        "meanBpm": 70.90709926451412,
+        "sdnnMs": 57.83573246357028,
+        "rmssdMs": 21.928209516733766
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr031-005min",
+      "record": "nsr031",
+      "startMinute": 5,
+      "total": 408,
+      "accepted": 405,
+      "rejected": 3,
+      "rejectionFraction": 0.007352941176470588,
+      "quality": "usable",
+      "durationSeconds": 298.9140625,
+      "app": {
+        "meanBpm": 83.12132549438803,
+        "sdnnMs": 64.16598030343728,
+        "rmssdMs": 18.678930921079974
+      },
+      "reference": {
+        "meanBpm": 83.12132549438803,
+        "sdnnMs": 64.16598030343722,
+        "rmssdMs": 18.678930921079974
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 5.684341886080802e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr031-060min",
+      "record": "nsr031",
+      "startMinute": 60,
+      "total": 408,
+      "accepted": 401,
+      "rejected": 7,
+      "rejectionFraction": 0.01715686274509804,
+      "quality": "usable",
+      "durationSeconds": 299.4375,
+      "app": {
+        "meanBpm": 82.92084006462035,
+        "sdnnMs": 48.2491035044447,
+        "rmssdMs": 15.401454859518068
+      },
+      "reference": {
+        "meanBpm": 82.92084006462035,
+        "sdnnMs": 48.24910350444474,
+        "rmssdMs": 15.401454859518068
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -4.263256414560601e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr031-360min",
+      "record": "nsr031",
+      "startMinute": 360,
+      "total": 377,
+      "accepted": 375,
+      "rejected": 2,
+      "rejectionFraction": 0.005305039787798408,
+      "quality": "usable",
+      "durationSeconds": 299.359375,
+      "app": {
+        "meanBpm": 75.55683815620327,
+        "sdnnMs": 31.638805108475086,
+        "rmssdMs": 16.0435316642167
+      },
+      "reference": {
+        "meanBpm": 75.55683815620327,
+        "sdnnMs": 31.63880510847506,
+        "rmssdMs": 16.0435316642167
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.4868995751603507e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr032-005min",
+      "record": "nsr032",
+      "startMinute": 5,
+      "total": 249,
+      "accepted": 247,
+      "rejected": 2,
+      "rejectionFraction": 0.008032128514056224,
+      "quality": "usable",
+      "durationSeconds": 148.6796875,
+      "app": {
+        "meanBpm": 100.46925480641916,
+        "sdnnMs": 14.323483556187547,
+        "rmssdMs": 7.8125
+      },
+      "reference": {
+        "meanBpm": 100.46925480641916,
+        "sdnnMs": 14.323483556187549,
+        "rmssdMs": 7.8125
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.7763568394002505e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr032-060min",
+      "record": "nsr032",
+      "startMinute": 60,
+      "total": 383,
+      "accepted": 373,
+      "rejected": 10,
+      "rejectionFraction": 0.02610966057441253,
+      "quality": "usable",
+      "durationSeconds": 299.421875,
+      "app": {
+        "meanBpm": 104.0325392213829,
+        "sdnnMs": 24.6930770738862,
+        "rmssdMs": 18.952248258217175
+      },
+      "reference": {
+        "meanBpm": 104.0325392213829,
+        "sdnnMs": 24.693077073886208,
+        "rmssdMs": 18.952248258217175
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr032-360min",
+      "record": "nsr032",
+      "startMinute": 360,
+      "total": 386,
+      "accepted": 382,
+      "rejected": 4,
+      "rejectionFraction": 0.010362694300518135,
+      "quality": "usable",
+      "durationSeconds": 299.1953125,
+      "app": {
+        "meanBpm": 77.42425841866357,
+        "sdnnMs": 38.514581051267385,
+        "rmssdMs": 17.275120558075788
+      },
+      "reference": {
+        "meanBpm": 77.42425841866357,
+        "sdnnMs": 38.51458105126738,
+        "rmssdMs": 17.275120558075788
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr033-005min",
+      "record": "nsr033",
+      "startMinute": 5,
+      "total": 308,
+      "accepted": 308,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.46875,
+      "app": {
+        "meanBpm": 61.70927684441198,
+        "sdnnMs": 80.9917384276536,
+        "rmssdMs": 24.11068375749787
+      },
+      "reference": {
+        "meanBpm": 61.70927684441198,
+        "sdnnMs": 80.9917384276536,
+        "rmssdMs": 24.11068375749787
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr033-060min",
+      "record": "nsr033",
+      "startMinute": 60,
+      "total": 322,
+      "accepted": 319,
+      "rejected": 3,
+      "rejectionFraction": 0.009316770186335404,
+      "quality": "usable",
+      "durationSeconds": 299.4296875,
+      "app": {
+        "meanBpm": 68.18212178559502,
+        "sdnnMs": 91.98659944536307,
+        "rmssdMs": 19.876658049537753
+      },
+      "reference": {
+        "meanBpm": 68.18212178559502,
+        "sdnnMs": 91.98659944536288,
+        "rmssdMs": 19.876658049537753
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.8474111129762605e-13,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr033-360min",
+      "record": "nsr033",
+      "startMinute": 360,
+      "total": 287,
+      "accepted": 287,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.0625,
+      "app": {
+        "meanBpm": 57.57993730407524,
+        "sdnnMs": 45.81963817142469,
+        "rmssdMs": 21.200016415624003
+      },
+      "reference": {
+        "meanBpm": 57.57993730407524,
+        "sdnnMs": 45.819638171424685,
+        "rmssdMs": 21.200016415624003
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr034-005min",
+      "record": "nsr034",
+      "startMinute": 5,
+      "total": 95,
+      "accepted": 94,
+      "rejected": 1,
+      "rejectionFraction": 0.010526315789473684,
+      "quality": "usable",
+      "durationSeconds": 118.5859375,
+      "app": {
+        "meanBpm": 62.74291673909264,
+        "sdnnMs": 65.36726892940342,
+        "rmssdMs": 16.791542062912015
+      },
+      "reference": {
+        "meanBpm": 62.74291673909264,
+        "sdnnMs": 65.36726892940342,
+        "rmssdMs": 16.791542062912015
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr034-060min",
+      "record": "nsr034",
+      "startMinute": 60,
+      "total": 285,
+      "accepted": 281,
+      "rejected": 4,
+      "rejectionFraction": 0.014035087719298246,
+      "quality": "usable",
+      "durationSeconds": 270.734375,
+      "app": {
+        "meanBpm": 69.86790986790986,
+        "sdnnMs": 44.59258576488106,
+        "rmssdMs": 13.234211779061248
+      },
+      "reference": {
+        "meanBpm": 69.86790986790986,
+        "sdnnMs": 44.59258576488104,
+        "rmssdMs": 13.234211779061248
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr034-360min",
+      "record": "nsr034",
+      "startMinute": 360,
+      "total": 351,
+      "accepted": 350,
+      "rejected": 1,
+      "rejectionFraction": 0.002849002849002849,
+      "quality": "usable",
+      "durationSeconds": 299.5546875,
+      "app": {
+        "meanBpm": 71.31865216237729,
+        "sdnnMs": 33.68841241909562,
+        "rmssdMs": 13.583393382738715
+      },
+      "reference": {
+        "meanBpm": 71.31865216237729,
+        "sdnnMs": 33.688412419095606,
+        "rmssdMs": 13.583393382738715
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr035-005min",
+      "record": "nsr035",
+      "startMinute": 5,
+      "total": 434,
+      "accepted": 433,
+      "rejected": 1,
+      "rejectionFraction": 0.002304147465437788,
+      "quality": "usable",
+      "durationSeconds": 299.3984375,
+      "app": {
+        "meanBpm": 88.19859961807765,
+        "sdnnMs": 43.57034437638015,
+        "rmssdMs": 24.437298614773013
+      },
+      "reference": {
+        "meanBpm": 88.19859961807765,
+        "sdnnMs": 43.57034437638013,
+        "rmssdMs": 24.437298614773013
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.1316282072803006e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr035-060min",
+      "record": "nsr035",
+      "startMinute": 60,
+      "total": 454,
+      "accepted": 454,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.2890625,
+      "app": {
+        "meanBpm": 91.01568821947845,
+        "sdnnMs": 24.284715905726905,
+        "rmssdMs": 13.851471857782174
+      },
+      "reference": {
+        "meanBpm": 91.01568821947845,
+        "sdnnMs": 24.284715905726923,
+        "rmssdMs": 13.851471857782174
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.7763568394002505e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr035-360min",
+      "record": "nsr035",
+      "startMinute": 360,
+      "total": 462,
+      "accepted": 462,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.796875,
+      "app": {
+        "meanBpm": 92.77205459394447,
+        "sdnnMs": 12.048005695344635,
+        "rmssdMs": 11.138055127844854
+      },
+      "reference": {
+        "meanBpm": 92.77205459394447,
+        "sdnnMs": 12.048005695344662,
+        "rmssdMs": 11.138055127844854
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.6645352591003757e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr036-005min",
+      "record": "nsr036",
+      "startMinute": 5,
+      "total": 505,
+      "accepted": 504,
+      "rejected": 1,
+      "rejectionFraction": 0.0019801980198019802,
+      "quality": "usable",
+      "durationSeconds": 299.0703125,
+      "app": {
+        "meanBpm": 104.63667820069203,
+        "sdnnMs": 23.5140888503794,
+        "rmssdMs": 14.748346826881853
+      },
+      "reference": {
+        "meanBpm": 104.63667820069203,
+        "sdnnMs": 23.514088850379384,
+        "rmssdMs": 14.748346826881853
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.7763568394002505e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr036-060min",
+      "record": "nsr036",
+      "startMinute": 60,
+      "total": 512,
+      "accepted": 509,
+      "rejected": 3,
+      "rejectionFraction": 0.005859375,
+      "quality": "usable",
+      "durationSeconds": 299.7890625,
+      "app": {
+        "meanBpm": 106.77155031137332,
+        "sdnnMs": 37.94452999160735,
+        "rmssdMs": 22.452486101016444
+      },
+      "reference": {
+        "meanBpm": 106.77155031137332,
+        "sdnnMs": 37.94452999160728,
+        "rmssdMs": 22.452486101016444
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 6.394884621840902e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr036-360min",
+      "record": "nsr036",
+      "startMinute": 360,
+      "total": 419,
+      "accepted": 381,
+      "rejected": 38,
+      "rejectionFraction": 0.09069212410501193,
+      "quality": "insufficient",
+      "durationSeconds": 299.5625,
+      "app": {
+        "meanBpm": 81.57230074433386,
+        "sdnnMs": 42.19449039182754,
+        "rmssdMs": 29.35021874186129
+      },
+      "reference": {
+        "meanBpm": 81.57230074433386,
+        "sdnnMs": 42.19449039182753,
+        "rmssdMs": 29.35021874186129
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr037-005min",
+      "record": "nsr037",
+      "startMinute": 5,
+      "total": 381,
+      "accepted": 378,
+      "rejected": 3,
+      "rejectionFraction": 0.007874015748031496,
+      "quality": "usable",
+      "durationSeconds": 299.328125,
+      "app": {
+        "meanBpm": 76.24330286794832,
+        "sdnnMs": 29.277288685127676,
+        "rmssdMs": 16.52867977897924
+      },
+      "reference": {
+        "meanBpm": 76.24330286794832,
+        "sdnnMs": 29.277288685127676,
+        "rmssdMs": 16.52867977897924
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr037-060min",
+      "record": "nsr037",
+      "startMinute": 60,
+      "total": 359,
+      "accepted": 357,
+      "rejected": 2,
+      "rejectionFraction": 0.005571030640668524,
+      "quality": "usable",
+      "durationSeconds": 299.7109375,
+      "app": {
+        "meanBpm": 74.19185495873359,
+        "sdnnMs": 67.20460140363379,
+        "rmssdMs": 15.154461606002261
+      },
+      "reference": {
+        "meanBpm": 74.19185495873359,
+        "sdnnMs": 67.20460140363375,
+        "rmssdMs": 15.154461606002261
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 4.263256414560601e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr037-360min",
+      "record": "nsr037",
+      "startMinute": 360,
+      "total": 323,
+      "accepted": 321,
+      "rejected": 2,
+      "rejectionFraction": 0.006191950464396285,
+      "quality": "usable",
+      "durationSeconds": 299.1328125,
+      "app": {
+        "meanBpm": 64.78883603584663,
+        "sdnnMs": 28.869814584251568,
+        "rmssdMs": 17.5348730987298
+      },
+      "reference": {
+        "meanBpm": 64.78883603584663,
+        "sdnnMs": 28.869814584251568,
+        "rmssdMs": 17.5348730987298
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr038-005min",
+      "record": "nsr038",
+      "startMinute": 5,
+      "total": 254,
+      "accepted": 254,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 148.40625,
+      "app": {
+        "meanBpm": 102.69109286165508,
+        "sdnnMs": 37.55592628061222,
+        "rmssdMs": 15.050903314683296
+      },
+      "reference": {
+        "meanBpm": 102.69109286165508,
+        "sdnnMs": 37.5559262806122,
+        "rmssdMs": 15.050903314683296
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.1316282072803006e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr038-060min",
+      "record": "nsr038",
+      "startMinute": 60,
+      "total": 520,
+      "accepted": 520,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.5,
+      "app": {
+        "meanBpm": 104.17362270450751,
+        "sdnnMs": 28.082910204129508,
+        "rmssdMs": 10.936209667900895
+      },
+      "reference": {
+        "meanBpm": 104.17362270450751,
+        "sdnnMs": 28.082910204129483,
+        "rmssdMs": 10.936209667900895
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.4868995751603507e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr038-360min",
+      "record": "nsr038",
+      "startMinute": 360,
+      "total": 363,
+      "accepted": 363,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.2421875,
+      "app": {
+        "meanBpm": 72.78385505051824,
+        "sdnnMs": 36.451576281881735,
+        "rmssdMs": 17.623029086345422
+      },
+      "reference": {
+        "meanBpm": 72.78385505051824,
+        "sdnnMs": 36.45157628188173,
+        "rmssdMs": 17.623029086345422
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr039-005min",
+      "record": "nsr039",
+      "startMinute": 5,
+      "total": 203,
+      "accepted": 203,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 148.9453125,
+      "app": {
+        "meanBpm": 81.77498033044847,
+        "sdnnMs": 37.56237864211215,
+        "rmssdMs": 12.902983593441625
+      },
+      "reference": {
+        "meanBpm": 81.77498033044847,
+        "sdnnMs": 37.56237864211214,
+        "rmssdMs": 12.902983593441625
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr039-060min",
+      "record": "nsr039",
+      "startMinute": 60,
+      "total": 383,
+      "accepted": 383,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.609375,
+      "app": {
+        "meanBpm": 76.69986962190352,
+        "sdnnMs": 25.593067500437353,
+        "rmssdMs": 17.80447543596099
+      },
+      "reference": {
+        "meanBpm": 76.69986962190352,
+        "sdnnMs": 25.593067500437325,
+        "rmssdMs": 17.80447543596099
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr039-360min",
+      "record": "nsr039",
+      "startMinute": 360,
+      "total": 410,
+      "accepted": 409,
+      "rejected": 1,
+      "rejectionFraction": 0.0024390243902439024,
+      "quality": "usable",
+      "durationSeconds": 299.8828125,
+      "app": {
+        "meanBpm": 83.16661812597633,
+        "sdnnMs": 21.164802371556878,
+        "rmssdMs": 15.127602092046265
+      },
+      "reference": {
+        "meanBpm": 83.16661812597633,
+        "sdnnMs": 21.164802371556906,
+        "rmssdMs": 15.127602092046265
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr040-005min",
+      "record": "nsr040",
+      "startMinute": 5,
+      "total": 445,
+      "accepted": 445,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.265625,
+      "app": {
+        "meanBpm": 89.21839920639064,
+        "sdnnMs": 29.092846330534698,
+        "rmssdMs": 17.091414724287457
+      },
+      "reference": {
+        "meanBpm": 89.21839920639064,
+        "sdnnMs": 29.0928463305347,
+        "rmssdMs": 17.091414724287457
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -3.552713678800501e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr040-060min",
+      "record": "nsr040",
+      "startMinute": 60,
+      "total": 524,
+      "accepted": 524,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.2421875,
+      "app": {
+        "meanBpm": 105.06539957705664,
+        "sdnnMs": 22.29173458957525,
+        "rmssdMs": 31.634155877103524
+      },
+      "reference": {
+        "meanBpm": 105.06539957705664,
+        "sdnnMs": 22.291734589575263,
+        "rmssdMs": 31.634155877103524
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr040-360min",
+      "record": "nsr040",
+      "startMinute": 360,
+      "total": 369,
+      "accepted": 369,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.9140625,
+      "app": {
+        "meanBpm": 74.06811113143932,
+        "sdnnMs": 28.517020570792106,
+        "rmssdMs": 13.414700782939143
+      },
+      "reference": {
+        "meanBpm": 74.06811113143932,
+        "sdnnMs": 28.517020570792116,
+        "rmssdMs": 13.414700782939143
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.0658141036401503e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr041-005min",
+      "record": "nsr041",
+      "startMinute": 5,
+      "total": 312,
+      "accepted": 308,
+      "rejected": 4,
+      "rejectionFraction": 0.01282051282051282,
+      "quality": "usable",
+      "durationSeconds": 299.4140625,
+      "app": {
+        "meanBpm": 72.91064328206393,
+        "sdnnMs": 81.5180272003525,
+        "rmssdMs": 70.5784300042783
+      },
+      "reference": {
+        "meanBpm": 72.91064328206393,
+        "sdnnMs": 81.51802720035248,
+        "rmssdMs": 70.5784300042783
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr041-060min",
+      "record": "nsr041",
+      "startMinute": 60,
+      "total": 335,
+      "accepted": 334,
+      "rejected": 1,
+      "rejectionFraction": 0.0029850746268656717,
+      "quality": "usable",
+      "durationSeconds": 298.5,
+      "app": {
+        "meanBpm": 68.26484990419416,
+        "sdnnMs": 41.365343549191046,
+        "rmssdMs": 26.109036852139635
+      },
+      "reference": {
+        "meanBpm": 68.26484990419416,
+        "sdnnMs": 41.365343549191046,
+        "rmssdMs": 26.109036852139635
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr041-360min",
+      "record": "nsr041",
+      "startMinute": 360,
+      "total": 349,
+      "accepted": 349,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.90625,
+      "app": {
+        "meanBpm": 70.05541035023523,
+        "sdnnMs": 27.42245424518006,
+        "rmssdMs": 21.611553762201435
+      },
+      "reference": {
+        "meanBpm": 70.05541035023523,
+        "sdnnMs": 27.422454245180067,
+        "rmssdMs": 21.611553762201435
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr042-005min",
+      "record": "nsr042",
+      "startMinute": 5,
+      "total": 217,
+      "accepted": 217,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 147.609375,
+      "app": {
+        "meanBpm": 88.20577961257543,
+        "sdnnMs": 37.46729475711616,
+        "rmssdMs": 14.673733944771673
+      },
+      "reference": {
+        "meanBpm": 88.20577961257543,
+        "sdnnMs": 37.46729475711616,
+        "rmssdMs": 14.673733944771673
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr042-060min",
+      "record": "nsr042",
+      "startMinute": 60,
+      "total": 406,
+      "accepted": 406,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.28125,
+      "app": {
+        "meanBpm": 81.39500887543072,
+        "sdnnMs": 29.413959986455087,
+        "rmssdMs": 18.65006805832748
+      },
+      "reference": {
+        "meanBpm": 81.39500887543072,
+        "sdnnMs": 29.413959986455033,
+        "rmssdMs": 18.65006805832748
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 5.3290705182007514e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr042-360min",
+      "record": "nsr042",
+      "startMinute": 360,
+      "total": 383,
+      "accepted": 383,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.1171875,
+      "app": {
+        "meanBpm": 76.82607673622901,
+        "sdnnMs": 98.2264592650889,
+        "rmssdMs": 19.594547301471582
+      },
+      "reference": {
+        "meanBpm": 76.82607673622901,
+        "sdnnMs": 98.22645926508886,
+        "rmssdMs": 19.594547301471582
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 4.263256414560601e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr043-005min",
+      "record": "nsr043",
+      "startMinute": 5,
+      "total": 467,
+      "accepted": 462,
+      "rejected": 5,
+      "rejectionFraction": 0.010706638115631691,
+      "quality": "usable",
+      "durationSeconds": 299.6640625,
+      "app": {
+        "meanBpm": 97.9775777323687,
+        "sdnnMs": 23.331114507789476,
+        "rmssdMs": 13.196863541403152
+      },
+      "reference": {
+        "meanBpm": 97.9775777323687,
+        "sdnnMs": 23.331114507789543,
+        "rmssdMs": 13.196863541403152
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -6.750155989720952e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr043-060min",
+      "record": "nsr043",
+      "startMinute": 60,
+      "total": 373,
+      "accepted": 370,
+      "rejected": 3,
+      "rejectionFraction": 0.00804289544235925,
+      "quality": "usable",
+      "durationSeconds": 299.25,
+      "app": {
+        "meanBpm": 80.70663750745548,
+        "sdnnMs": 18.1682339096366,
+        "rmssdMs": 13.238867807190191
+      },
+      "reference": {
+        "meanBpm": 80.70663750745548,
+        "sdnnMs": 18.16823390963663,
+        "rmssdMs": 13.238867807190191
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr043-360min",
+      "record": "nsr043",
+      "startMinute": 360,
+      "total": 366,
+      "accepted": 362,
+      "rejected": 4,
+      "rejectionFraction": 0.01092896174863388,
+      "quality": "usable",
+      "durationSeconds": 299.1953125,
+      "app": {
+        "meanBpm": 76.43681953150775,
+        "sdnnMs": 26.8320185306489,
+        "rmssdMs": 14.02048931200992
+      },
+      "reference": {
+        "meanBpm": 76.43681953150775,
+        "sdnnMs": 26.832018530648927,
+        "rmssdMs": 14.02048931200992
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr044-005min",
+      "record": "nsr044",
+      "startMinute": 5,
+      "total": 484,
+      "accepted": 470,
+      "rejected": 14,
+      "rejectionFraction": 0.028925619834710745,
+      "quality": "usable",
+      "durationSeconds": 299.7578125,
+      "app": {
+        "meanBpm": 96.93063723515668,
+        "sdnnMs": 26.439932624792412,
+        "rmssdMs": 14.750809086603201
+      },
+      "reference": {
+        "meanBpm": 96.93063723515668,
+        "sdnnMs": 26.439932624792416,
+        "rmssdMs": 14.750809086603201
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -3.552713678800501e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr044-060min",
+      "record": "nsr044",
+      "startMinute": 60,
+      "total": 571,
+      "accepted": 404,
+      "rejected": 167,
+      "rejectionFraction": 0.29246935201401053,
+      "quality": "insufficient",
+      "durationSeconds": 299.640625,
+      "app": {
+        "meanBpm": 114.48306398051805,
+        "sdnnMs": 13.577115971427215,
+        "rmssdMs": 15.347884419435264
+      },
+      "reference": {
+        "meanBpm": 114.48306398051805,
+        "sdnnMs": 13.577115971427196,
+        "rmssdMs": 15.347884419435264
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.9539925233402755e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr044-360min",
+      "record": "nsr044",
+      "startMinute": 360,
+      "total": 372,
+      "accepted": 335,
+      "rejected": 37,
+      "rejectionFraction": 0.09946236559139784,
+      "quality": "insufficient",
+      "durationSeconds": 299.375,
+      "app": {
+        "meanBpm": 89.63210702341138,
+        "sdnnMs": 30.726516038172765,
+        "rmssdMs": 20.335985559935626
+      },
+      "reference": {
+        "meanBpm": 89.63210702341138,
+        "sdnnMs": 30.72651603817276,
+        "rmssdMs": 20.335985559935626
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 3.552713678800501e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr045-005min",
+      "record": "nsr045",
+      "startMinute": 5,
+      "total": 167,
+      "accepted": 164,
+      "rejected": 3,
+      "rejectionFraction": 0.017964071856287425,
+      "quality": "usable",
+      "durationSeconds": 147.7890625,
+      "app": {
+        "meanBpm": 84.50885668276972,
+        "sdnnMs": 39.61723141534292,
+        "rmssdMs": 32.11094316426158
+      },
+      "reference": {
+        "meanBpm": 84.50885668276972,
+        "sdnnMs": 39.617231415342914,
+        "rmssdMs": 32.11094316426158
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr045-060min",
+      "record": "nsr045",
+      "startMinute": 60,
+      "total": 420,
+      "accepted": 415,
+      "rejected": 5,
+      "rejectionFraction": 0.011904761904761904,
+      "quality": "usable",
+      "durationSeconds": 299.125,
+      "app": {
+        "meanBpm": 91.57831221446426,
+        "sdnnMs": 27.46122722882342,
+        "rmssdMs": 26.231669835688727
+      },
+      "reference": {
+        "meanBpm": 91.57831221446426,
+        "sdnnMs": 27.461227228823414,
+        "rmssdMs": 26.231669835688727
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr045-360min",
+      "record": "nsr045",
+      "startMinute": 360,
+      "total": 349,
+      "accepted": 349,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.6875,
+      "app": {
+        "meanBpm": 69.87278415015642,
+        "sdnnMs": 28.203903588316276,
+        "rmssdMs": 31.13191590697227
+      },
+      "reference": {
+        "meanBpm": 69.87278415015642,
+        "sdnnMs": 28.203903588316262,
+        "rmssdMs": 31.13191590697227
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr046-005min",
+      "record": "nsr046",
+      "startMinute": 5,
+      "total": 189,
+      "accepted": 188,
+      "rejected": 1,
+      "rejectionFraction": 0.005291005291005291,
+      "quality": "usable",
+      "durationSeconds": 148.0859375,
+      "app": {
+        "meanBpm": 77.35133397621344,
+        "sdnnMs": 53.08692333875274,
+        "rmssdMs": 23.45849194330344
+      },
+      "reference": {
+        "meanBpm": 77.35133397621344,
+        "sdnnMs": 53.08692333875274,
+        "rmssdMs": 23.45849194330344
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr046-060min",
+      "record": "nsr046",
+      "startMinute": 60,
+      "total": 552,
+      "accepted": 416,
+      "rejected": 136,
+      "rejectionFraction": 0.2463768115942029,
+      "quality": "insufficient",
+      "durationSeconds": 299.3515625,
+      "app": {
+        "meanBpm": 109.88787232578936,
+        "sdnnMs": 49.99781366045769,
+        "rmssdMs": 16.78076328225946
+      },
+      "reference": {
+        "meanBpm": 109.88787232578936,
+        "sdnnMs": 49.99781366045771,
+        "rmssdMs": 16.78076328225946
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.1316282072803006e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr046-360min",
+      "record": "nsr046",
+      "startMinute": 360,
+      "total": 340,
+      "accepted": 340,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.40625,
+      "app": {
+        "meanBpm": 68.13485022440247,
+        "sdnnMs": 22.400123651338696,
+        "rmssdMs": 19.13193384870693
+      },
+      "reference": {
+        "meanBpm": 68.13485022440247,
+        "sdnnMs": 22.40012365133869,
+        "rmssdMs": 19.13193384870693
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr047-005min",
+      "record": "nsr047",
+      "startMinute": 5,
+      "total": 445,
+      "accepted": 444,
+      "rejected": 1,
+      "rejectionFraction": 0.0022471910112359553,
+      "quality": "usable",
+      "durationSeconds": 299.6953125,
+      "app": {
+        "meanBpm": 93.55061728395061,
+        "sdnnMs": 48.467509390354536,
+        "rmssdMs": 19.684424811899873
+      },
+      "reference": {
+        "meanBpm": 93.55061728395061,
+        "sdnnMs": 48.467509390354515,
+        "rmssdMs": 19.684424811899873
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.1316282072803006e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr047-060min",
+      "record": "nsr047",
+      "startMinute": 60,
+      "total": 410,
+      "accepted": 409,
+      "rejected": 1,
+      "rejectionFraction": 0.0024390243902439024,
+      "quality": "usable",
+      "durationSeconds": 299.5234375,
+      "app": {
+        "meanBpm": 83.2768631193828,
+        "sdnnMs": 75.72598908072966,
+        "rmssdMs": 25.58497222035984
+      },
+      "reference": {
+        "meanBpm": 83.2768631193828,
+        "sdnnMs": 75.72598908072962,
+        "rmssdMs": 25.58497222035984
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 4.263256414560601e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr047-360min",
+      "record": "nsr047",
+      "startMinute": 360,
+      "total": 419,
+      "accepted": 419,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.2578125,
+      "app": {
+        "meanBpm": 84.00783187573424,
+        "sdnnMs": 45.13904463068378,
+        "rmssdMs": 21.984464239837173
+      },
+      "reference": {
+        "meanBpm": 84.00783187573424,
+        "sdnnMs": 45.13904463068377,
+        "rmssdMs": 21.984464239837173
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr048-005min",
+      "record": "nsr048",
+      "startMinute": 5,
+      "total": 413,
+      "accepted": 410,
+      "rejected": 3,
+      "rejectionFraction": 0.007263922518159807,
+      "quality": "usable",
+      "durationSeconds": 299.453125,
+      "app": {
+        "meanBpm": 88.68859846777828,
+        "sdnnMs": 63.39940400438614,
+        "rmssdMs": 58.93729904916485
+      },
+      "reference": {
+        "meanBpm": 88.68859846777828,
+        "sdnnMs": 63.39940400438632,
+        "rmssdMs": 58.93729904916485
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.7763568394002505e-13,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr048-060min",
+      "record": "nsr048",
+      "startMinute": 60,
+      "total": 407,
+      "accepted": 407,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.1015625,
+      "app": {
+        "meanBpm": 81.64450829306517,
+        "sdnnMs": 52.04112353492759,
+        "rmssdMs": 23.36683723810981
+      },
+      "reference": {
+        "meanBpm": 81.64450829306517,
+        "sdnnMs": 52.04112353492761,
+        "rmssdMs": 23.36683723810981
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr048-360min",
+      "record": "nsr048",
+      "startMinute": 360,
+      "total": 445,
+      "accepted": 441,
+      "rejected": 4,
+      "rejectionFraction": 0.008988764044943821,
+      "quality": "usable",
+      "durationSeconds": 299.453125,
+      "app": {
+        "meanBpm": 99.23469088778201,
+        "sdnnMs": 97.0915018163797,
+        "rmssdMs": 122.2534821273959
+      },
+      "reference": {
+        "meanBpm": 99.23469088778201,
+        "sdnnMs": 97.0915018163797,
+        "rmssdMs": 122.2534821273959
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr049-005min",
+      "record": "nsr049",
+      "startMinute": 5,
+      "total": 293,
+      "accepted": 287,
+      "rejected": 6,
+      "rejectionFraction": 0.020477815699658702,
+      "quality": "usable",
+      "durationSeconds": 299.3203125,
+      "app": {
+        "meanBpm": 59.98856925128596,
+        "sdnnMs": 116.8326040605652,
+        "rmssdMs": 143.39117199335257
+      },
+      "reference": {
+        "meanBpm": 59.98856925128596,
+        "sdnnMs": 116.83260406056516,
+        "rmssdMs": 143.39117199335257
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 4.263256414560601e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr049-060min",
+      "record": "nsr049",
+      "startMinute": 60,
+      "total": 394,
+      "accepted": 394,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.140625,
+      "app": {
+        "meanBpm": 79.02637764429356,
+        "sdnnMs": 71.15108434501505,
+        "rmssdMs": 31.45310113120358
+      },
+      "reference": {
+        "meanBpm": 79.02637764429356,
+        "sdnnMs": 71.15108434501502,
+        "rmssdMs": 31.45310113120358
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 2.842170943040401e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr049-360min",
+      "record": "nsr049",
+      "startMinute": 360,
+      "total": 394,
+      "accepted": 394,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.8359375,
+      "app": {
+        "meanBpm": 78.84311732978973,
+        "sdnnMs": 63.156552037082015,
+        "rmssdMs": 56.86766609245921
+      },
+      "reference": {
+        "meanBpm": 78.84311732978973,
+        "sdnnMs": 63.15655203708198,
+        "rmssdMs": 56.86766609245921
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 3.552713678800501e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr050-005min",
+      "record": "nsr050",
+      "startMinute": 5,
+      "total": 496,
+      "accepted": 495,
+      "rejected": 1,
+      "rejectionFraction": 0.0020161290322580645,
+      "quality": "usable",
+      "durationSeconds": 299.03125,
+      "app": {
+        "meanBpm": 100.87833355446465,
+        "sdnnMs": 63.66581041980906,
+        "rmssdMs": 78.50124916642827
+      },
+      "reference": {
+        "meanBpm": 100.87833355446465,
+        "sdnnMs": 63.66581041980911,
+        "rmssdMs": 78.50124916642827
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -4.973799150320701e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr050-060min",
+      "record": "nsr050",
+      "startMinute": 60,
+      "total": 561,
+      "accepted": 561,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.640625,
+      "app": {
+        "meanBpm": 112.33456745059185,
+        "sdnnMs": 91.86533144316951,
+        "rmssdMs": 14.716175227859091
+      },
+      "reference": {
+        "meanBpm": 112.33456745059185,
+        "sdnnMs": 91.86533144316947,
+        "rmssdMs": 14.716175227859091
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 4.263256414560601e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr050-360min",
+      "record": "nsr050",
+      "startMinute": 360,
+      "total": 466,
+      "accepted": 466,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.296875,
+      "app": {
+        "meanBpm": 93.41895066562256,
+        "sdnnMs": 31.236116199149144,
+        "rmssdMs": 13.881186260159732
+      },
+      "reference": {
+        "meanBpm": 93.41895066562256,
+        "sdnnMs": 31.236116199149137,
+        "rmssdMs": 13.881186260159732
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr051-005min",
+      "record": "nsr051",
+      "startMinute": 5,
+      "total": 264,
+      "accepted": 264,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 219.015625,
+      "app": {
+        "meanBpm": 72.32360704858387,
+        "sdnnMs": 67.77395272365531,
+        "rmssdMs": 44.910411157096185
+      },
+      "reference": {
+        "meanBpm": 72.32360704858387,
+        "sdnnMs": 67.77395272365533,
+        "rmssdMs": 44.910411157096185
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr051-060min",
+      "record": "nsr051",
+      "startMinute": 60,
+      "total": 365,
+      "accepted": 365,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.1875,
+      "app": {
+        "meanBpm": 73.19824524754543,
+        "sdnnMs": 107.40778339329711,
+        "rmssdMs": 95.9054946479838
+      },
+      "reference": {
+        "meanBpm": 73.19824524754543,
+        "sdnnMs": 107.40778339329718,
+        "rmssdMs": 95.9054946479838
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -7.105427357601002e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr051-360min",
+      "record": "nsr051",
+      "startMinute": 360,
+      "total": 389,
+      "accepted": 389,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.03125,
+      "app": {
+        "meanBpm": 78.05204305570071,
+        "sdnnMs": 46.51966340335244,
+        "rmssdMs": 32.46471307494738
+      },
+      "reference": {
+        "meanBpm": 78.05204305570071,
+        "sdnnMs": 46.51966340335244,
+        "rmssdMs": 32.46471307494738
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 0,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr052-005min",
+      "record": "nsr052",
+      "startMinute": 5,
+      "total": 490,
+      "accepted": 490,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.4921875,
+      "app": {
+        "meanBpm": 98.16616668840486,
+        "sdnnMs": 43.43356288879795,
+        "rmssdMs": 15.261296165775343
+      },
+      "reference": {
+        "meanBpm": 98.16616668840486,
+        "sdnnMs": 43.43356288879796,
+        "rmssdMs": 15.261296165775343
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr052-060min",
+      "record": "nsr052",
+      "startMinute": 60,
+      "total": 468,
+      "accepted": 468,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.625,
+      "app": {
+        "meanBpm": 93.7171464330413,
+        "sdnnMs": 51.496871496682246,
+        "rmssdMs": 16.127168674609774
+      },
+      "reference": {
+        "meanBpm": 93.7171464330413,
+        "sdnnMs": 51.49687149668229,
+        "rmssdMs": 16.127168674609774
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -4.263256414560601e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr052-360min",
+      "record": "nsr052",
+      "startMinute": 360,
+      "total": 590,
+      "accepted": 590,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.4765625,
+      "app": {
+        "meanBpm": 118.20624527169802,
+        "sdnnMs": 25.237520528430913,
+        "rmssdMs": 9.363054783851208
+      },
+      "reference": {
+        "meanBpm": 118.20624527169802,
+        "sdnnMs": 25.237520528430874,
+        "rmssdMs": 9.363054783851208
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 3.907985046680551e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr053-005min",
+      "record": "nsr053",
+      "startMinute": 5,
+      "total": 377,
+      "accepted": 377,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.8203125,
+      "app": {
+        "meanBpm": 75.44518852437658,
+        "sdnnMs": 67.48198959227437,
+        "rmssdMs": 34.51082706327234
+      },
+      "reference": {
+        "meanBpm": 75.44518852437658,
+        "sdnnMs": 67.48198959227436,
+        "rmssdMs": 34.51082706327234
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 1.4210854715202004e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr053-060min",
+      "record": "nsr053",
+      "startMinute": 60,
+      "total": 379,
+      "accepted": 379,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.5546875,
+      "app": {
+        "meanBpm": 75.91268288866286,
+        "sdnnMs": 57.86821055243872,
+        "rmssdMs": 30.081064005555874
+      },
+      "reference": {
+        "meanBpm": 75.91268288866286,
+        "sdnnMs": 57.86821055243868,
+        "rmssdMs": 30.081064005555874
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 3.552713678800501e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr053-360min",
+      "record": "nsr053",
+      "startMinute": 360,
+      "total": 360,
+      "accepted": 360,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 298.9140625,
+      "app": {
+        "meanBpm": 72.26157183555055,
+        "sdnnMs": 57.26857715463461,
+        "rmssdMs": 29.74196916342236
+      },
+      "reference": {
+        "meanBpm": 72.26157183555055,
+        "sdnnMs": 57.268577154634634,
+        "rmssdMs": 29.74196916342236
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -2.1316282072803006e-14,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr054-005min",
+      "record": "nsr054",
+      "startMinute": 5,
+      "total": 491,
+      "accepted": 491,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.640625,
+      "app": {
+        "meanBpm": 98.31777650310268,
+        "sdnnMs": 36.301693181199816,
+        "rmssdMs": 18.437148690876523
+      },
+      "reference": {
+        "meanBpm": 98.31777650310268,
+        "sdnnMs": 36.30169318119981,
+        "rmssdMs": 18.437148690876523
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr054-060min",
+      "record": "nsr054",
+      "startMinute": 60,
+      "total": 490,
+      "accepted": 490,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.25,
+      "app": {
+        "meanBpm": 98.24561403508773,
+        "sdnnMs": 63.26380166997745,
+        "rmssdMs": 25.97848291033557
+      },
+      "reference": {
+        "meanBpm": 98.24561403508773,
+        "sdnnMs": 63.263801669977454,
+        "rmssdMs": 25.97848291033557
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": -7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    },
+    {
+      "id": "nsr054-360min",
+      "record": "nsr054",
+      "startMinute": 360,
+      "total": 553,
+      "accepted": 553,
+      "rejected": 0,
+      "rejectionFraction": 0,
+      "quality": "usable",
+      "durationSeconds": 299.9140625,
+      "app": {
+        "meanBpm": 110.63169136992369,
+        "sdnnMs": 32.62898933465265,
+        "rmssdMs": 13.730383992319364
+      },
+      "reference": {
+        "meanBpm": 110.63169136992369,
+        "sdnnMs": 32.628989334652644,
+        "rmssdMs": 13.730383992319364
+      },
+      "differences": {
+        "meanBpm": 0,
+        "sdnnMs": 7.105427357601002e-15,
+        "rmssdMs": 0
+      }
+    }
+  ]
+}

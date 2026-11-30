@@ -1,4 +1,4 @@
-name: Verify and publish public demo
+name: Verify evaluation and publish Medicine demo
 on:
   push:
     branches: [main]

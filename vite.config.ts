@@ -3,7 +3,7 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: process.env.GITHUB_PAGES === "true" ? "/aura-care/" : "/",
+  base: process.env.GITHUB_PAGES === "true" ? "/aura-care-medicine/" : "/",
   plugins: [
     react(),
     {

@@ -1,5 +1,5 @@
 {
-  "name": "aura-care",
+  "name": "aura-care-medicine",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -14,7 +14,9 @@
     "preview": "vite preview",
     "test": "node --test tests/*.test.mjs",
     "typecheck": "tsc -b",
-    "check": "npm run typecheck && npm test"
+    "evaluate": "node evaluation/run.mjs",
+    "evaluate:check": "node evaluation/run.mjs --check",
+    "check": "npm run typecheck && npm test && npm run evaluate:check"
   },
   "dependencies": {
     "lucide-react": "^1.61.0",
