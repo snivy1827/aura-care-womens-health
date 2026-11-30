@@ -1,6 +1,6 @@
 # Medicine release checks — 2026-11-30
 
-This release is preparation for AI for Medicine; this file does not certify a Devpost submission or a new video publication.
+This release was prepared and formally submitted to AI for Medicine. The preparation checks below are historical; final submission was verified separately on 2026-11-30, as recorded in [MEDICINE-SUBMISSION.md](MEDICINE-SUBMISSION.md).
 
 ## Automated verification
 
@@ -27,6 +27,6 @@ These checks establish the specific desktop interactions observed. They do not e
 - The final MP4 is 1920×1080, 228.856 seconds, with English synthetic narration and burned-in captions. Full-file decoding completed without errors. The published YouTube player offered 1080p HD and visibly played the correct release with audio.
 - YouTube confirmed **Video published**, using **Unlisted** visibility: https://youtu.be/2_DRaJ7w2JY . Copyright checks reported no issue at publication; that is not a guarantee about future platform decisions.
 - The Devpost project https://devpost.com/software/aura-care-medicine contains the new title/pitch, cover, full written story, evaluation, harms, limitations, attribution, technology tags, independent demo/repository URLs, two captioned screenshots and the new embedded video.
-- The project was read back in preview and the finalization view showed **DRAFT · 3/4 steps done**. The rules/terms checkbox remained unchecked and **Submit project** was not pressed.
+- At the initial preparation checkpoint, the project was read back in preview and the finalization view showed **DRAFT · 3/4 steps done**. The rules/terms checkbox was left unchecked then. This checkpoint was superseded by the user's later explicit final-submission authorization and the successful submission below.
 
-Formal competition submission remains outstanding. A complete draft and a published project preview are not a submission receipt. The previous event's video was not reused as this release's demonstration.
+Formal submission was completed after action-time confirmation of the rules/terms. Devpost displayed **Project submitted!**, the public project listed AI for Medicine under **SUBMITTED TO**, and a fresh competition management page showed **SUBMITTED** beside **AURA Care Medicine**. Verified 2026-11-30, 11:05 Asia/Taipei. The previous event's video was not reused as this release's demonstration.

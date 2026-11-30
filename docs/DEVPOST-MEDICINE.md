@@ -1,6 +1,6 @@
 # AI for Medicine 2026 — submission copy
 
-Prepared 2026-11-30, Asia/Taipei. The participant confirmed registration. This document does not assert a formally submitted entry. Canonical submission copy for this independent repository; earlier event documents describe the earlier release.
+Prepared 2026-11-30, Asia/Taipei. Formal submission was completed and verified on 2026-11-30; see [submission checks](MEDICINE-SUBMISSION.md). Canonical submission copy for this independent repository; earlier event documents describe the earlier release.
 
 ## Project name
 
@@ -83,6 +83,6 @@ React; TypeScript; Vite; Node.js; Python; NeuroKit2; WFDB; PhysioNet; Naive Baye
 - Registered: confirmed by participant on 2026-11-30. Registration is not formal project submission.
 - Deadline: 2026-12-05 12:45 Asia/Taipei (2026-12-04 23:45 EST), verified against https://ai-for-medicine.devpost.com/rules .
 - Video completed and published: https://youtu.be/2_DRaJ7w2JY (unlisted, approximately 3:49, English, 1080p). Actual Medicine-site recording, English synthetic narration and captions. Input → process → result is visible in the first 60 seconds.
-- Draft filled and saved: https://devpost.com/software/aura-care-medicine . The preview includes the video, source/demo links, two captioned screenshots, complete evaluation, harms, limitations and attribution. As of 2026-11-30 the competition entry is DRAFT, 3/4 steps done; terms are unchecked and final submission has not been executed.
+- Submitted project: https://devpost.com/software/aura-care-medicine . It includes the video, source/demo links, two captioned screenshots, complete evaluation, harms, limitations and attribution. On 2026-11-30 the user explicitly confirmed acceptance of the Official Rules and Devpost Terms at the final step. Submission produced **Project submitted!**; a fresh competition management view showed **SUBMITTED**.
 - Keep the existing STEM2Connect entry separate; do not attach this new competition to the same editable software page.
-- Final submission still requires eligibility review and acceptance of binding terms at the final step. This document and the project preview are not a submission receipt.
+- Formal entry status was verified on the authenticated competition management page, not inferred from the existence of the public project. [Verification record](MEDICINE-SUBMISSION.md). Submission does not establish eligibility approval, judging outcome or an award.

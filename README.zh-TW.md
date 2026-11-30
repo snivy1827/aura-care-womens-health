@@ -6,9 +6,9 @@ AI for Medicine 2026 的獨立參賽版本：在既有醫院員工支持入口�
 
 [開啟評估展示](https://snivy1827.github.io/aura-care-medicine/?lang=zh#evaluation) · [英文完整報告](evaluation/REPORT.md) · [評審操作指南](docs/MEDICINE-JUDGES.md) · [English](README.md)
 
-**[觀看新版展示影片：英文、約 3 分 49 秒、1080p](https://youtu.be/2_DRaJ7w2JY)** · [影片章節與製作說明](docs/MEDICINE-DEMO.md) · [Devpost 專案預覽](https://devpost.com/software/aura-care-medicine)
+**[觀看新版展示影片：英文、約 3 分 49 秒、1080p](https://youtu.be/2_DRaJ7w2JY)** · [影片章節與製作說明](docs/MEDICINE-DEMO.md) · [已提交的 Devpost 作品](https://devpost.com/software/aura-care-medicine)
 
-影片已發布，Devpost 草稿已填妥並嵌入影片；截至 2026-11-30 查核時仍為 DRAFT，尚未正式送出。
+影片已發布，作品已正式提交 AI for Medicine；2026-11-30 台灣時間 11:05 讀回競賽管理清單為 **SUBMITTED**。[提交查核紀錄](docs/MEDICINE-SUBMISSION.md)。
 
 ## 這次確實完成的評估
 

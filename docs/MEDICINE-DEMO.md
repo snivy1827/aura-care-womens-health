@@ -29,6 +29,6 @@ This release's footage shows its local-memory/encrypted-local-storage options, n
 - Final file: H.264/AAC MP4, 1920×1080, 228.856 seconds, 8,252,775 bytes; full-file decode passed.
 - SHA-256: `6a0c8c5f47390183afd5ad7135faaa2c4fc17feb9f82c810f44583a8dcba0fba`.
 - YouTube visibly confirmed publication, unlisted visibility and no issue in its initial copyright check. Its player visibly played the correct video with audio and offered 1080p HD.
-- Devpost preview embeds this video and displays the complete evaluation and attribution. The competition entry remains an unsubmitted draft until its final submission step is completed.
+- Devpost embeds this video and displays the complete evaluation and attribution. Formal submission was completed and independently read back as **SUBMITTED** on the competition management page on 2026-11-30. [Submission verification](MEDICINE-SUBMISSION.md).
 
 The channel requires phone verification for custom thumbnails. A system-generated thumbnail is used on YouTube; the custom cover is included in this repository and the Devpost project.

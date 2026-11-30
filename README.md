@@ -6,7 +6,9 @@ A bilingual hospital staff support prototype with voluntary local data controls,
 
 **[Open the evaluation demo](https://snivy1827.github.io/aura-care-medicine/?lang=en#evaluation)** · [Full evaluation report](evaluation/REPORT.md) · [繁體中文](README.zh-TW.md) · [Judge walkthrough](docs/MEDICINE-JUDGES.md) · [Submission copy](docs/DEVPOST-MEDICINE.md)
 
-**[Watch the Medicine demonstration — 3:49, English, 1080p](https://youtu.be/2_DRaJ7w2JY)** · [Video chapters and production notes](docs/MEDICINE-DEMO.md) · [Devpost project preview](https://devpost.com/software/aura-care-medicine)
+**[Watch the Medicine demonstration — 3:49, English, 1080p](https://youtu.be/2_DRaJ7w2JY)** · [Video chapters and production notes](docs/MEDICINE-DEMO.md) · [Submitted Devpost project](https://devpost.com/software/aura-care-medicine)
+
+Formal AI for Medicine entry status was read back as **SUBMITTED** on 2026-11-30. [Submission verification](docs/MEDICINE-SUBMISSION.md).
 
 [![AURA Care Medicine: employee choice and inspectable evidence](docs/media/medicine-cover.png)](https://youtu.be/2_DRaJ7w2JY)
 
