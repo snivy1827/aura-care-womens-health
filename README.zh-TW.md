@@ -6,6 +6,10 @@ AI for Medicine 2026 的獨立參賽版本：在既有醫院員工支持入口�
 
 [開啟評估展示](https://snivy1827.github.io/aura-care-medicine/?lang=zh#evaluation) · [英文完整報告](evaluation/REPORT.md) · [評審操作指南](docs/MEDICINE-JUDGES.md) · [English](README.md)
 
+**[觀看新版展示影片：英文、約 3 分 49 秒、1080p](https://youtu.be/2_DRaJ7w2JY)** · [影片章節與製作說明](docs/MEDICINE-DEMO.md) · [Devpost 專案預覽](https://devpost.com/software/aura-care-medicine)
+
+影片已發布，Devpost 草稿已填妥並嵌入影片；截至 2026-11-30 查核時仍為 DRAFT，尚未正式送出。
+
 ## 這次確實完成的評估
 
 - PhysioNet 全部 54 份公開 ECG 註記、每份三個預先指定片段，共 162 個五分鐘視窗；原始檔案雜湊均與來源清單相符。

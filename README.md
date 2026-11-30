@@ -6,6 +6,10 @@ A bilingual hospital staff support prototype with voluntary local data controls,
 
 **[Open the evaluation demo](https://snivy1827.github.io/aura-care-medicine/?lang=en#evaluation)** · [Full evaluation report](evaluation/REPORT.md) · [繁體中文](README.zh-TW.md) · [Judge walkthrough](docs/MEDICINE-JUDGES.md) · [Submission copy](docs/DEVPOST-MEDICINE.md)
 
+**[Watch the Medicine demonstration — 3:49, English, 1080p](https://youtu.be/2_DRaJ7w2JY)** · [Video chapters and production notes](docs/MEDICINE-DEMO.md) · [Devpost project preview](https://devpost.com/software/aura-care-medicine)
+
+[![AURA Care Medicine: employee choice and inspectable evidence](docs/media/medicine-cover.png)](https://youtu.be/2_DRaJ7w2JY)
+
 ## Start with an inspectable result
 
 1. Open the demo's **Evaluation & evidence** page. Choose an external ECG annotation window and press **Recompute from public intervals**. The page imports the same interval function used by the measurement tools and compares its output with the published NeuroKit2 reference. Nothing is saved to personal records.

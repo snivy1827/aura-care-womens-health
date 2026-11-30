@@ -82,6 +82,7 @@ React; TypeScript; Vite; Node.js; Python; NeuroKit2; WFDB; PhysioNet; Naive Baye
 
 - Registered: confirmed by participant on 2026-11-30. Registration is not formal project submission.
 - Deadline: 2026-12-05 12:45 Asia/Taipei (2026-12-04 23:45 EST), verified against https://ai-for-medicine.devpost.com/rules .
-- Video: prepare a Medicine-specific working demonstration, showing input → process → result within its first 60 seconds. Prior workflow footage is source material, not evidence that this evaluation page was previously filmed.
+- Video completed and published: https://youtu.be/2_DRaJ7w2JY (unlisted, approximately 3:49, English, 1080p). Actual Medicine-site recording, English synthetic narration and captions. Input → process → result is visible in the first 60 seconds.
+- Draft filled and saved: https://devpost.com/software/aura-care-medicine . The preview includes the video, source/demo links, two captioned screenshots, complete evaluation, harms, limitations and attribution. As of 2026-11-30 the competition entry is DRAFT, 3/4 steps done; terms are unchecked and final submission has not been executed.
 - Keep the existing STEM2Connect entry separate; do not attach this new competition to the same editable software page.
-- Final submission requires the actual video URL, eligibility checks and action-time consent for any binding terms. This file is copy, not a submission receipt.
+- Final submission still requires eligibility review and acceptance of binding terms at the final step. This document and the project preview are not a submission receipt.

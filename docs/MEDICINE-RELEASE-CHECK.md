@@ -21,6 +21,12 @@ On the published Medicine site, using its guest memory mode:
 
 These checks establish the specific desktop interactions observed. They do not establish device-wide camera performance, mobile usability, hospital deployment readiness or clinical validity.
 
-## Remaining submission work
+## Video and Devpost preparation
 
-A new competition-specific demonstration video and the actual Devpost submission must be completed and verified separately. The previous event's video demonstrates the earlier release and must not be described as showing this evaluation interface.
+- A new Medicine-specific video was recorded from this release's actual public site using an isolated OBS Browser Source. No microphone or desktop capture was used.
+- The final MP4 is 1920×1080, 228.856 seconds, with English synthetic narration and burned-in captions. Full-file decoding completed without errors. The published YouTube player offered 1080p HD and visibly played the correct release with audio.
+- YouTube confirmed **Video published**, using **Unlisted** visibility: https://youtu.be/2_DRaJ7w2JY . Copyright checks reported no issue at publication; that is not a guarantee about future platform decisions.
+- The Devpost project https://devpost.com/software/aura-care-medicine contains the new title/pitch, cover, full written story, evaluation, harms, limitations, attribution, technology tags, independent demo/repository URLs, two captioned screenshots and the new embedded video.
+- The project was read back in preview and the finalization view showed **DRAFT · 3/4 steps done**. The rules/terms checkbox remained unchecked and **Submit project** was not pressed.
+
+Formal competition submission remains outstanding. A complete draft and a published project preview are not a submission receipt. The previous event's video was not reused as this release's demonstration.

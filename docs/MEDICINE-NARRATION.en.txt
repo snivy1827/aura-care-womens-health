@@ -1,0 +1,17 @@
+Hospital staff deserve a doorway to support that they can choose to use, without turning every concern into an employer report. AURA Care Medicine combines voluntary resource navigation with measurements and evidence that a judge can inspect.
+
+Here is a public ECG annotation window, not an employee health record. I select the window and click recompute. The actual application function runs in the browser, producing heart rate, sample S D N N, and R M S S D beside the NeuroKit reference. All fifty four recordings and one hundred sixty two prespecified windows were evaluated, with no omitted results.
+
+This second window fails the current quality rule. Its rejected intervals and calculations remain visible. Ten such windows stay in the report. Agreement on identically retained intervals checks arithmetic. It does not validate the filtering policy, camera accuracy, fatigue detection, or mental health diagnosis.
+
+The local resource classifier is compared with fixed keywords and a majority baseline. On sixty balanced synthetic queries, Naive Bayes gets forty six correct, while keywords get forty seven. The model does not beat the simpler baseline. Forty additional cases probe mixed needs, negation, unrelated requests, and safety wording. Chinese and English results differ substantially. These implementation aware synthetic cases are not independent clinical validation.
+
+Now consider a fictional employee who cannot sleep after night shifts. The query is processed locally and suggests the sleep resource category. The employee can inspect service access conditions and sources, or browse manually. This is navigation, not a diagnosis or a live referral. All hospital services here are simulated.
+
+The Medicine demo starts in page memory, with optional passphrase encrypted local retention. An employee chooses what to keep, back up, or delete. Here I delete a fictional record and undo that deletion within the current page. There is no account server connected to this release. Local encryption cannot protect a compromised device or an unlocked page.
+
+The prototype also includes an attention task, experimental camera pulse, and interval import. ECG heart rate variability and P P G pulse rate variability are kept distinct. Camera pulse does not produce H R V. These tools still need synchronized reference device evaluation.
+
+A hospital could maintain its reviewed resource directory and access conditions while employees retain choice. Real deployment still requires consent, reviewed access controls, retention policies, security review, and an approved connector. No real hospital database or institutional single sign on is connected today.
+
+Wrong routes can delay support. Negation and safety words can be misread. This app must not determine fitness for duty or employment outcomes. With another month, I would start independent text annotation and consented usability tests, then compare devices against synchronized references. The repository publishes the protocol, all cases, references, and rerun instructions. Employee choice, with evidence you can inspect.
