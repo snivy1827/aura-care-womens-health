@@ -49,7 +49,7 @@ export function validDemoState(
     return false;
   if (
     [...value.checkins, ...(value.checkinHistory ?? [])].some(
-      (c) => !c.simulated || !["", DEMO_NOTE, DEMO_NOTE_EN].includes(c.note),
+      (c) => c.careContext !== undefined || !c.simulated || !["", DEMO_NOTE, DEMO_NOTE_EN].includes(c.note),
     )
   )
     return false;

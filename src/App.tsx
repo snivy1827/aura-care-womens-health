@@ -26,6 +26,9 @@ import { jsonDirectoryProvider } from "./care/directory";
 import { IntegrationPage } from "./care/IntegrationPage";
 import { MeasurementPage } from "./care/MeasurementPage";
 import { RelationshipsPage } from "./care/RelationshipsPage";
+import { CaregiverPage } from "./care/CaregiverPage";
+import { clearCareContexts } from "./care/caregiver";
+import "./care/caregiver.css";
 import { DataPage } from "./care/DataPage";
 import { EvaluationPage } from "./care/EvaluationPage";
 import { useData } from "./care/useData";
@@ -51,6 +54,7 @@ import {
 import { Breathing, Modal, SafetyContent } from "./care/ui";
 import "./App.css";
 const NAV = [
+  { id: "caregiver", icon: HeartHandshake, zh: "照顧與健康分析", en: "Care & health patterns" },
   { id: "evaluation", icon: BookOpen, zh: "評估與證據", en: "Evaluation & evidence" },
   { id: "home", icon: Home, zh: "我的日常", en: "My day" },
   {
@@ -87,12 +91,12 @@ export default function App() {
   }, []);
   const [lang, setLang] = useState<Lang>(() => {
     try {
-      const s = new URLSearchParams(location.search).get("lang") ?? localStorage.getItem("aura-care-medicine-language");
+      const s = new URLSearchParams(location.search).get("lang") ?? localStorage.getItem("aura-care-innovateher-language");
       if (s === "zh" || s === "en") return s;
     } catch {}
     return navigator.language.startsWith("zh") ? "zh" : "en";
   });
-  const [requestedPage, setPage] = useState<Page>(location.hash === "#evaluation" ? "evaluation" : "home"),
+  const [requestedPage, setPage] = useState<Page>(NAV.some(n => `#${n.id}` === location.hash) ? location.hash.slice(1) as Page : "home"),
     [guestHospitalId, setHospitalId] = useState("qingchuan"),
     [guestPersonaId, setPersonaId] = useState("nurse");
   const [hospitals, setHospitals] = useState<Hospital[]>(HOSPITALS);
@@ -175,13 +179,13 @@ export default function App() {
   }, [toast]);
   useEffect(() => {
     try {
-      localStorage.setItem("aura-care-medicine-language", lang);
+      localStorage.setItem("aura-care-innovateher-language", lang);
     } catch {}
     document.documentElement.lang = lang === "zh" ? "zh-Hant" : "en";
     document.title = txt(
       lang,
-      "AURA Care Medicine｜自主支持與可檢查的證據",
-      "AURA Care Medicine | Employee-led support, inspectable evidence",
+      "AURA Care Women’s Health｜女性輪班照顧者的自主支持",
+      "AURA Care Women’s Health | Support for women balancing shifts and family care",
     );
   }, [lang]);
   const startTour = () => {
@@ -249,6 +253,7 @@ export default function App() {
     },
   ];
   const heading: Record<Page, [string, string, string, string]> = {
+    caregiver: ["照顧別人，也照顧自己。", "Care for others. Make room for yourself.", "自願記錄照顧、輪班與女性健康情境，探索個人線索與支持選項。", "Opt-in care, shift and women's health context, personal patterns and support options."],
     evaluation: ["把證據攤開來看。", "Evidence you can inspect.", "外部 ECG 間期、參考軟體與固定文字案例；結果與限制一起呈現。", "External ECG intervals, reference software and fixed text cases. Results and limitations, together."],
     measurements: [
       "用實際量測，補足感受。",
@@ -341,7 +346,7 @@ export default function App() {
           </span>
           <span>
             AURA<span className="brand-care">care</span>
-            <small>CARE FOR THE CAREGIVERS</small>
+            <small>WOMEN’S HEALTH</small>
           </span>
         </a>
         <div className="workspace-label">
@@ -387,7 +392,7 @@ export default function App() {
           </button>
           <div className="sidebar-footer">
             <span className="tiny-orb" />
-            AI for Medicine 2026
+            {txt(lang, "女性輪班照顧者 · 本機改版", "Women shift caregivers · Local edition")}
           </div>
         </div>
       </aside>
@@ -562,7 +567,7 @@ export default function App() {
           )}
           {page === "home" && canUse && (
             <section className="platform-banner">
-              <BookOpen size={20} /><div><strong>{txt(lang,"AI for Medicine：評估與證據","AI for Medicine: evaluation & evidence")}</strong><span>{txt(lang,"54 份外部 ECG 紀錄、162 個片段，及公開的文字分類基準比較。","54 external ECG recordings, 162 windows and a transparent text-routing baseline comparison.")}</span></div><button className="text-button" onClick={()=>navigate("evaluation")}>{txt(lang,"查看與重算","Inspect & recompute")} <ChevronRight size={15}/></button>
+              <HeartHandshake size={20} /><div><strong>{txt(lang,"女性輪班照顧者：自主支持與個人線索","Women balancing shifts and family care")}</strong><span>{txt(lang,"照顧負荷、休息與自願健康情境，接到自己選擇的支持。","Connect care workload, rest and optional health context to support you choose.")}</span></div><button className="text-button" onClick={()=>navigate("caregiver")}>{txt(lang,"探索照顧與健康分析","Explore care & health patterns")} <ChevronRight size={15}/></button>
             </section>
           )}
           {page === "home" && canUse && (
@@ -712,6 +717,14 @@ export default function App() {
               support={() => navigate("resources")}
             />
           )}
+          {page === "caregiver" && canUse && <CaregiverPage
+            key={`${data.generation}-${hospitalId}-${personaId}`}
+            lang={lang} records={state.checkins} hospital={hospitalId} persona={personaId}
+            edit={() => navigate("checkin")}
+            privacy={() => navigate("privacy")}
+            support={topic => { setResourceTopic(topic === "general" ? "all" : topic); setPage("resources"); history.replaceState(null, "", "#resources"); window.scrollTo({ top: 0, behavior: "instant" }); }}
+            remove={() => persist(s => clearCareContexts(s, { hospital: hospitalId, persona: personaId }))}
+          />}
           {page === "checkin" && canUse && (
             <CheckInPage
               key={`${data.generation}-${hospitalId}-${personaId}`}
@@ -720,7 +733,7 @@ export default function App() {
               storageDescription={modeLabel(lang, data.mode)}
               today={today}
               privacy={() => navigate("privacy")}
-              save={async (values, note, immediate) => {
+              save={async (values, note, immediate, careContext, simulated) => {
                 if (immediate || hasSafetyLanguage(note)) setModal("safety");
                 const saved = await persist((s) =>
                   upsertCheckIn(s, {
@@ -731,11 +744,12 @@ export default function App() {
                     values,
                     note,
                     immediateSupport: immediate,
+                    ...(careContext ? { careContext } : {}),
                     recordedAt: new Date().toISOString(),
-                    ...(data.demoOnly ? { simulated: true } : {}),
+                    ...(data.demoOnly || simulated ? { simulated: true } : {}),
                   }),
                 );
-                navigate("home");
+                navigate(careContext ? "caregiver" : "home");
                 setToast(saved ? savedMessage : unsavedMessage);
               }}
             />
@@ -772,7 +786,7 @@ export default function App() {
           )}
           <footer className="main-footer">
             <span>
-              <span className="footer-heart">♡</span>AURA Care ·{" "}
+              <span className="footer-heart">♡</span>AURA Care Women’s Health ·{" "}
               {txt(lang, "照顧照顧者", "Care for the people who care")}
             </span>
             <button onClick={() => setModal("safety")}>

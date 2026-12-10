@@ -14,7 +14,7 @@ type Report = {
   rr: { records: number; plannedWindows: number; evaluatedWindows: number; usableWindows: number; omitted: unknown[]; metrics: Record<string, { n: number; mae: number; maxAbsolute: number }>; environment: Record<string, string> };
   routingCases: Case[]; rrCases: RRCase[];
 };
-const repo = "https://github.com/snivy1827/aura-care-medicine";
+const repo = "https://github.com/snivy1827/aura-care-womens-health";
 const pct = (n: number) => `${(n * 100).toFixed(1)}%`;
 const num = (n: number | null, decimals = 3) => n === null ? "—" : n.toFixed(decimals);
 const base = `${import.meta.env.BASE_URL}evaluation/`;

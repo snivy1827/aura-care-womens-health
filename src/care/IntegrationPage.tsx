@@ -37,7 +37,7 @@ export function IntegrationPage({
         </p>
         <a
           className="button primary"
-          href="https://github.com/snivy1827/aura-care"
+          href="https://github.com/snivy1827/aura-care-womens-health"
           target="_blank"
           rel="noreferrer"
         >

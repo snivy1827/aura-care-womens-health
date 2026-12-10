@@ -1,4 +1,5 @@
 import type { SavedState } from "./types";
+import { copyCareContext } from "./caregiver.ts";
 import { emptyState, localDate, validState } from "./storage.ts";
 export type Scope = { hospital: string; persona: string };
 export type RecordKind =
@@ -26,6 +27,7 @@ export function normalizeState(s: SavedState): SavedState {
       "recordedAt",
     ]),
     values: [...c.values],
+    ...(c.careContext ? { careContext: copyCareContext(c.careContext) } : {}),
   });
   const measurement = (m) => ({
     ...pick(m, ["id", "hospital", "persona", "measuredAt", "device", "source"]),

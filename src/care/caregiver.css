@@ -1,0 +1,60 @@
+.care-page { display: grid; gap: 24px; }
+.care-page .panel { padding: clamp(20px, 4vw, 32px); min-width: 0; }
+.care-page h2 { margin-bottom: 12px; }
+.care-page p, .care-fields p { line-height: 1.75; }
+.care-intro h2 { font-size: clamp(23px, 3vw, 32px); max-width: 780px; line-height: 1.4; }
+.care-fields { margin: 28px 0; padding: 24px; border: 1px solid #dcd4e7; background: #fbf8fd; border-radius: 18px; }
+.care-input-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin: 22px 0; }
+.care-input-grid label { display: flex; flex-direction: column; gap: 9px; font-size: 14px; font-weight: 600; min-width: 0; }
+.care-input-grid input, .care-input-grid select { min-height: 44px; width: 100%; border: 1px solid #c9c0d4; background: white; color: #352c43; border-radius: 10px; padding: 10px; font: inherit; }
+.care-input-grid input:focus, .care-input-grid select:focus { outline: 3px solid #baa4d1; outline-offset: 2px; }
+.care-tag-group { border: 1px solid #dcd4e7; border-radius: 12px; padding: 16px; margin: 18px 0; }
+.care-tag-group legend { font-size: 14px; font-weight: 700; padding: 0 8px; }
+.care-tag-group .checkbox-row { margin: 12px 0; }
+.care-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; background: #f3eef8; border-radius: 12px; padding: 16px; margin: 20px 0 10px; }
+.care-support-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0; }
+.care-support-grid .button { white-space: normal; text-align: left; }
+.care-source { border: 1px solid #e0d8e9; border-radius: 12px; padding: 18px; flex: 1 1 240px; }
+.care-source a { color: #604285; font-weight: 700; line-height: 1.5; }
+.care-source p { margin: 10px 0; font-size: 13px; }
+.care-source small { color: #62596e; line-height: 1.65; }
+.care-page table { width: 100%; border-collapse: collapse; }
+.care-page th, .care-page td { text-align: left; padding: 12px; border-bottom: 1px solid #e5dfea; }
+.care-page caption { text-align: left; padding: 12px; font-size: 13px; }
+.care-page .data-table-wrap { overflow-x: auto; }
+.care-page .relationship-chart { max-height: 330px; }
+@media (max-width: 680px) { .care-input-grid { grid-template-columns: 1fr; } .care-fields { padding: 16px; } .care-page .form-actions { flex-wrap: wrap; } }
+.care-start-steps { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; padding: 0; list-style: none; counter-reset: care-step; margin: 24px 0; }
+.care-start-steps li { counter-increment: care-step; min-width: 0; padding: 20px; border-radius: 14px; background: #f8f5fb; border: 1px solid #e4dcec; }
+.care-start-steps li::before { content: "0" counter(care-step); display: block; color: #76558e; font-size: 13px; font-weight: 800; letter-spacing: .1em; margin-bottom: 12px; }
+.care-start-steps h3 { font-size: 17px; line-height: 1.5; margin: 0; }
+.care-start-steps p { font-size: 14px; }
+.care-start-steps .button { white-space: normal; }
+.care-guide-overview, .care-reading-guide { border: 1px solid #e0d7e9; border-radius: 12px; padding: 16px 18px; margin: 20px 0; }
+.care-guide-overview summary, .care-reading-guide summary { color: #51376b; cursor: pointer; font-weight: 700; line-height: 1.6; }
+.care-guide-overview summary:focus-visible, .care-reading-guide summary:focus-visible { outline: 3px solid #baa4d1; outline-offset: 4px; border-radius: 4px; }
+.care-guide-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+.care-guide-card { min-width: 0; padding: 18px; border-radius: 12px; border: 1px solid #e4dcec; }
+.care-guide-card h3 { font-size: 16px; line-height: 1.5; margin: 0; }
+.care-guide-card p { font-size: 14px; }
+.care-guide-example { background: #f5f0fa; padding: 12px 14px; border-radius: 9px; line-height: 1.7; }
+.care-selected-guide { border-left: 4px solid #9570ae; padding: 20px; background: #faf7fc; border-radius: 0 12px 12px 0; margin: 24px 0; }
+.care-selected-guide h3 { margin: 0; line-height: 1.5; font-size: 19px; }
+.care-selected-guide dl { margin-bottom: 0; }
+.care-selected-guide dl > div { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 14px; margin-top: 16px; }
+.care-selected-guide dt { font-weight: 700; color: #63457c; line-height: 1.7; }
+.care-selected-guide dd { margin: 0; font-size: 14px; line-height: 1.8; }
+.care-selected-guide dd p { margin-bottom: 0; }
+.care-reading-guide li, .care-form-start li { margin: 12px 0; line-height: 1.8; }
+.care-reading-guide ul, .care-form-start ol { padding-left: 22px; }
+.care-field { min-width: 0; }
+.care-field-help { font-size: 13px; color: #5e5469; margin: 10px 0 6px; }
+.care-field-example { font-size: 13px; color: #66477d; margin: 6px 0 0; padding: 10px; border-radius: 8px; background: #f1eaf6; }
+.care-field-help, .care-field-example { font-weight: 400; line-height: 1.75; }
+.care-form-start { background: #f8f4fb; border: 1px solid #e2d7eb; padding: 22px; border-radius: 14px; margin: 24px 0; }
+.care-form-start h3 { line-height: 1.5; margin: 0 0 12px; }
+.care-form-start p { line-height: 1.8; }
+.care-form-start-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.care-explorer { scroll-margin-top: 96px; }
+@media (max-width: 900px) { .care-start-steps { grid-template-columns: 1fr; gap: 12px; } }
+@media (max-width: 680px) { .care-guide-grid { grid-template-columns: 1fr; } .care-selected-guide dl > div { grid-template-columns: 1fr; gap: 5px; } .care-form-start { padding: 16px; } .care-guide-overview, .care-reading-guide { padding: 14px; } }

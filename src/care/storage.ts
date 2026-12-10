@@ -1,7 +1,8 @@
 import type { CheckIn, SavedState } from "./types";
 import { validHospitalId } from "./directory.ts";
 import { validMeasurement } from "./measurements.ts";
-export const STORAGE_KEY = "aura-care-medicine-demo-v1";
+import { validCareContext } from "./caregiver.ts";
+export const STORAGE_KEY = "aura-care-innovateher-demo-v1";
 export const emptyState = (): SavedState => ({
   version: 1,
   checkins: [],
@@ -65,6 +66,7 @@ function validCheckIn(c: CheckIn) {
       (typeof c.recordedAt === "string" &&
         Number.isFinite(Date.parse(c.recordedAt)))) &&
     typeof c.immediateSupport === "boolean"
+    && (c.careContext === undefined || validCareContext(c.careContext))
   );
 }
 export function loadState(): SavedState {
@@ -111,8 +113,8 @@ export function upsertCheckIn(s: SavedState, c: CheckIn): SavedState {
   const changed =
     old &&
     old.id !== c.id &&
-    JSON.stringify([old.values, old.note, old.immediateSupport]) !==
-      JSON.stringify([c.values, c.note, c.immediateSupport]);
+    JSON.stringify([old.values, old.note, old.immediateSupport, old.careContext, old.simulated]) !==
+      JSON.stringify([c.values, c.note, c.immediateSupport, c.careContext, c.simulated]);
   return {
     ...s,
     checkinHistory: changed

@@ -475,7 +475,7 @@ export function RelationshipsPage({
     </>
   );
 }
-function Scatter({
+export function Scatter({
   pairs,
   xLabel,
   yLabel,
@@ -491,7 +491,7 @@ function Scatter({
       <div className="scatter-empty">
         {txt(
           lang,
-          "目前沒有有效配對。可先切換「獨立模擬關聯展示」了解操作。",
+          "目前沒有有效配對。可先切換獨立虛構範例了解操作。",
           "No eligible pairs yet. Try the separate synthetic example to explore the interface.",
         )}
       </div>

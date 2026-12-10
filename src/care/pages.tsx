@@ -1,4 +1,6 @@
 import { useState, type FormEvent } from "react";
+import { CaregiverFields } from "./CaregiverFields";
+import { CARE_SOURCES, emptyCareContext, type CareContext } from "./caregiver";
 import {
   ArrowUpRight,
   BookOpen,
@@ -35,6 +37,7 @@ import {
 } from "./types";
 import { SafetyContent, TrendChart } from "./ui";
 export type Page =
+  | "caregiver"
   | "evaluation"
   | "home"
   | "checkin"
@@ -393,7 +396,7 @@ export function CheckInPage({
 }: {
   lang: Lang;
   today: CheckIn | undefined;
-  save: (values: number[], note: string, immediate: boolean) => void;
+  save: (values: number[], note: string, immediate: boolean, context?: CareContext, simulated?: boolean) => void;
   privacy: () => void;
   storageDescription: string;
   demoOnly?: boolean;
@@ -404,10 +407,19 @@ export function CheckInPage({
     [note, setNote] = useState(today?.note ?? ""),
     [consent, setConsent] = useState(false),
     [immediate, setImmediate] = useState(today?.immediateSupport ?? false);
+  const [careContext, setCareContext] = useState<CareContext | undefined>(today?.careContext);
+  const [fictional, setFictional] = useState(!!today?.simulated);
+  const fillCareExample = () => {
+    setAnswers([2, 1, 2, 2, 3]);
+    setCareContext({ ...emptyCareContext(), shift: "night", careHours: 5, restHours: 0.5, sleepInterruptions: 3, discomfort: 2, emotionalLoad: 4, supportBarrier: 3, healthContexts: ["postpartum"], needs: ["caregiving", "adjustments", "sleep"] });
+    setNote(txt(lang, "虛構示範：產後復工輪大夜，下班還要照顧家人，想了解休息與照顧支持。", "Fictional example: returning to night shifts after birth, caring for family after work, and looking for rest and caregiving support."));
+    setFictional(true); setConsent(false);
+  };
+  const clearForm = () => { setAnswers([null, null, null, null, null]); setNote(""); setCareContext(undefined); setFictional(false); setImmediate(false); setConsent(false); };
   const submit = (e: FormEvent) => {
     e.preventDefault();
     if (answers.some((v) => v === null) || !consent) return;
-    save(answers as number[], note.trim(), immediate);
+    save(answers as number[], note.trim(), immediate, careContext, fictional);
   };
   return (
     <div className="form-layout">
@@ -436,6 +448,20 @@ export function CheckInPage({
             }}
           />
         </div>
+        <section className="care-form-start" aria-labelledby="care-form-start-title">
+          <h3 id="care-form-start-title">{txt(lang, "第一次填寫？照這個順序就好", "First check-in? Follow these steps")}</h3>
+          <ol>
+            <li>{txt(lang, "完成下方五題自評，每題1–5分：1較差，5較好。五題填完才能保存。", "Complete the five ratings below: 1 is worse and 5 is better. All five are needed to save.")}</li>
+            <li>{txt(lang, "自願勾選生活情境，再填想記錄的欄位；不知道就留白，確實沒有才填0。健康標記與支持需求都可略過。", "Opt in to context, then complete the fields you want. Leave unknown values blank; enter zero only when it is truly zero. Health labels and support needs can be skipped.")}</li>
+            <li>{txt(lang, "確認頁面上方的保存模式，在表單末端勾選展示同意，再按保存。今天重填會更新當日紀錄，不會增加配對天數。", "Check the storage mode above, acknowledge the demo at the end of the form, then save. Refilling today updates that date, rather than adding another paired day.")}</li>
+          </ol>
+          <p>{txt(lang, "想先看怎麼填，可載入下面的虛構人物示範。保存示範會標記為模擬，不計入「我的自願紀錄」分析；立即看圖請用分析頁的14天範例。", "Load a fictional person below to see how the form works. Saved samples stay synthetic and are excluded from My opt-in records. For immediate charts, use the 14-day example on the analysis page.")}</p>
+          <div className="care-form-start-actions">
+            <button className="button secondary" type="button" onClick={fillCareExample}>{txt(lang, "填入女性輪班照顧者示範", "Woman shift caregiver example")}</button>
+            <button className="text-button" type="button" onClick={clearForm}>{txt(lang, "清空表單重新填寫", "Clear form and start again")}</button>
+          </div>
+          <p className="small-note">{txt(lang, "訪客紀錄會在重新整理後遺失；跨日保留可自願啟用本機加密保存。", "Guest records are lost on refresh. Opt in to encrypted local storage to keep demo records across days.")} <button type="button" className="text-button" onClick={privacy}>{txt(lang, "查看保存方式", "View storage options")}</button></p>
+        </section>
         {DIMENSIONS.map((d, i) => (
           <fieldset className="question" key={d.key}>
             <legend>
@@ -468,6 +494,8 @@ export function CheckInPage({
             </div>
           </fieldset>
         ))}
+        <CaregiverFields lang={lang} value={careContext} change={setCareContext} />
+        {fictional && <p className="small-note">{txt(lang, "已載入虛構示範，保存時將保留模擬標記並排除個人分析。", "Fictional example loaded; saved entries stay synthetic and are excluded from personal analysis.")}</p>}
         <label className="field-label" htmlFor="checkin-note">
           {txt(lang, "想留下什麼嗎？", "Anything you want to note?")}
           <span>
@@ -532,6 +560,7 @@ export function CheckInPage({
             type="button"
             onClick={() => {
               setAnswers([2, 1, 2, 2, 4]);
+              setFictional(true);
               setNote(
                 txt(
                   lang,
@@ -625,6 +654,11 @@ export function ResourcesPage({
   return (
     <>
       <section className="navigator-panel">
+        <details className="care-official-links">
+          <summary>{txt(lang, "女性健康與家庭照顧：官方資訊入口", "Women's health and family care: official information")}</summary>
+          <p className="small-note">{txt(lang, "這些外部官方入口與下方虛構院內服務分開；不傳送自評，不代為預約。查核日期：2026-12-09。", "These external official sources are separate from the fictional hospital services below. No check-ins are sent and no booking is made. Checked: 2026-12-09.")}</p>
+          {CARE_SOURCES.map(s => <p key={s.id}><a href={s.url} target="_blank" rel="noreferrer">{tr(s.title, lang)} ↗</a><br /><small>{tr(s.region, lang)}</small></p>)}
+        </details>
         <div className="navigator-title">
           <span className="icon-tile lavender">
             <Sparkles size={23} />
@@ -1170,7 +1204,7 @@ export function AboutPage({ lang, tour }: { lang: Lang; tour: () => void }) {
             )}
           </p>
           <a
-            href="https://github.com/snivy1827/aura-care/blob/main/docs/INTEGRATION.md"
+            href="https://github.com/snivy1827/aura-care-womens-health/blob/main/docs/INTEGRATION.md"
             target="_blank"
             rel="noreferrer"
           >

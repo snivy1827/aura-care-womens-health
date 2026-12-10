@@ -8,8 +8,9 @@ import {
   Undo2,
   Upload,
 } from "lucide-react";
-import { txt, type Lang, type SavedState } from "./types";
+import { tr, txt, type Lang, type SavedState } from "./types";
 import { localDate, seedState, upsertCheckIn } from "./storage";
+import { CARE_METRICS, CARE_NEEDS, CARE_SHIFTS, HEALTH_CONTEXTS, type CareMetric } from "./caregiver";
 import {
   counts,
   createBackup,
@@ -201,6 +202,7 @@ export function DataPage({
           )}
         </p>
         <div className="data-counts">
+          <p className="small-note">{txt(lang, "自願照顧／健康情境包含在對應自評及舊版本中，會隨自評備份、還原與刪除。可在「照顧與健康分析」單獨移除本角色全部情境。", "Opt-in care/health context is included with its current check-in and revisions for backup, restore and deletion. Remove all context separately in Care & health patterns.")}</p>
           <span>
             {n.checkins} {txt(lang, "筆目前自評", "current check-ins")}
           </span>
@@ -392,6 +394,13 @@ export function DataPage({
                                 <p>
                                   {r.note || txt(lang, "無備註", "No note")}
                                 </p>
+                                {r.careContext && <div className="small-note">
+                                  <strong>{txt(lang, "自願照顧／健康情境", "Opt-in care / health context")}</strong>
+                                  {r.careContext.shift && <p>{tr(CARE_SHIFTS[r.careContext.shift], lang)}</p>}
+                                  {(Object.keys(CARE_METRICS) as CareMetric[]).map(key => <p key={key}>{tr(CARE_METRICS[key].label, lang)}：{r.careContext![key] ?? txt(lang, "未填", "Not provided")}</p>)}
+                                  <p>{r.careContext.healthContexts.map(id => tr(HEALTH_CONTEXTS[id], lang)).join(" · ") || txt(lang, "未提供健康標記", "No health labels provided")}</p>
+                                  <p>{r.careContext.needs.map(id => tr(CARE_NEEDS[id].label, lang)).join(" · ") || txt(lang, "未選擇支持需求", "No support needs selected")}</p>
+                                </div>}
                                 {r.recordedAt && (
                                   <small>
                                     {new Date(r.recordedAt).toLocaleString()}

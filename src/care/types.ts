@@ -1,4 +1,5 @@
 import type { Measurement } from "./measurements";
+import type { CareContext } from "./caregiver";
 export type Lang = "zh" | "en";
 export type Topic =
   "sleep" | "workload" | "relationships" | "emotions" | "practical" | "general";
@@ -32,6 +33,7 @@ export interface CheckIn {
   immediateSupport: boolean;
   simulated?: boolean;
   recordedAt?: string;
+  careContext?: CareContext;
 }
 export interface Booking {
   id: string;
