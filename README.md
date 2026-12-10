@@ -1,8 +1,8 @@
 # AURA Care Women’s Health
 
-A local extension of **AURA Care Medicine**: optional care workload, rest and women's health context, descriptive personal patterns and source-labelled support. Existing measurement tools and reproducible evaluation remain available.
+A bilingual extension of **AURA Care Medicine**: optional care workload, rest and women's health context, descriptive personal patterns and source-labelled support. Existing measurement tools and reproducible evaluation remain available.
 
-**Source edition, 2026-12-10. Run locally; no hosted website for this edition or competition submission. Eligibility for a previously submitted project remains unconfirmed.**
+**GitHub Pages edition, 2026-12-10. [Open in English](https://snivy1827.github.io/aura-care-womens-health/?lang=en#caregiver) · [繁體中文](https://snivy1827.github.io/aura-care-womens-health/?lang=zh#caregiver). No competition submission. Eligibility for a previously submitted project remains unconfirmed.**
 
 [繁體中文](README.zh-TW.md) · [English quick start](docs/WOMENS-HEALTH-GUIDE.md) · [完整中文說明](docs/LOCAL-WOMEN-EDITION.zh-TW.md) · [Competition & language status](docs/COMPETITION-NOTES.md)
 
@@ -12,7 +12,7 @@ This iteration adds six optional numeric fields, self-labelled health and shift 
 
 Default storage is page memory, with opt-in encrypted local retention and separate storage keys. No hosted account backend is configured; the inherited synthetic-account policy rejects the new health-context fields. Context withdrawal preserves ratings and notes; delete complete records separately for health details in notes. Manage downloaded backups separately. Use fictional data in this prototype.
 
-Based on Medicine commit `063ac3a7f45f4dbe2366fefc44605f7df8c6ac26`, preserving MIT notices and history. Original deployments are unchanged. This edition has its own repository: https://github.com/snivy1827/aura-care-womens-health . The Medicine foundation is retained in Git history and attribution. CI verifies the code without deploying a website.
+Based on Medicine commit `063ac3a7f45f4dbe2366fefc44605f7df8c6ac26`, preserving MIT notices and history. Original deployments are unchanged. This edition has its own repository: https://github.com/snivy1827/aura-care-womens-health . The Medicine foundation is retained in Git history and attribution. CI checks types, tests and reproducible evaluation, then builds and deploys the static site to GitHub Pages on main. Pull requests only verify and build.
 
 The inherited ECG/routing evaluation does not validate this module. No staff pilot or clinical-effectiveness study was conducted. Existing routing limitations remain. AI assistance: OpenAI Codex supported implementation, synthetic fixtures, testing and documentation under participant direction.
 

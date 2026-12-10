@@ -6,7 +6,7 @@ This bilingual prototype helps women balancing shift work and family care record
 
 Node.js 24+: `npm ci`, then `npm run dev -- --host 127.0.0.1 --port 4178`.
 
-Open `http://127.0.0.1:4178/?lang=en#caregiver` for English or change `lang=en` to `lang=zh` for Traditional Chinese. The language switch preserves the current page. This source release does not provide a hosted Women's Health website.
+Open [the public English website](https://snivy1827.github.io/aura-care-womens-health/?lang=en#caregiver) or [Traditional Chinese](https://snivy1827.github.io/aura-care-womens-health/?lang=zh#caregiver). The language switch preserves the current page. For local development, use `http://127.0.0.1:4178/?lang=en#caregiver`.
 
 ## Explore without entering data
 

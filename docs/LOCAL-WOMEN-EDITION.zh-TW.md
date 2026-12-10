@@ -1,12 +1,12 @@
-# AURA Care Women’s Health｜女性健康本機版
+# AURA Care Women’s Health｜女性健康版
 
 以 **AURA Care Medicine** 為基底，讓同時承擔輪班與家庭照顧的人，自願記錄生活與女性健康情境、探索個人線索、找到支持資源。保留原有實驗量測、資料控制與可重現評估。
 
-**狀態：2026-12-09 本機改版。未發布、未投稿；InnovateHER是否接受既有作品改版仍待主辦確認。使用者已指定先不寄信。**
+**狀態：2026-12-10 GitHub Pages版。未投稿；InnovateHER是否接受既有作品改版仍待主辦確認。使用者已指定先不寄信。**
 
 ## 開啟
 
-目前本機預覽：<http://127.0.0.1:4178/?lang=zh#caregiver>，需本機服務持續執行。
+公開網站：[繁體中文](https://snivy1827.github.io/aura-care-womens-health/?lang=zh#caregiver) · [English](https://snivy1827.github.io/aura-care-womens-health/?lang=en#caregiver)，不需登入。本機預覽：<http://127.0.0.1:4178/?lang=zh#caregiver>，需本機服務持續執行。
 
 Node.js 24+、已安裝依賴後，在此目錄執行：
 
@@ -52,7 +52,7 @@ node node_modules/vite/bin/vite.js build
 
 ## 繼承與歸屬
 
-基準commit：`063ac3a7f45f4dbe2366fefc44605f7df8c6ac26`。新目錄保留Medicine Git歷史與MIT授權，分支`codex/women-shift-caregivers`；沒有修改或發布原本的AURA Care／Medicine網站。本版另使用獨立GitHub儲存庫 aura-care-womens-health，保留Medicine來源歷史。CI只檢查，不含網站部署。
+基準commit：`063ac3a7f45f4dbe2366fefc44605f7df8c6ac26`。新目錄保留Medicine Git歷史與MIT授權，分支`codex/women-shift-caregivers`；沒有修改或發布原本的AURA Care／Medicine網站。本版另使用獨立GitHub儲存庫 aura-care-womens-health，保留Medicine來源歷史。main通過檢查後會建置並部署GitHub Pages；PR只檢查與建置。
 
 舊Medicine投稿及影片紀錄屬歷史：[原英文README](INHERITED-MEDICINE-README.md)、[原中文README](INHERITED-MEDICINE-README.zh-TW.md)。舊文件及影片不代表本次已投稿。
 
