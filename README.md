@@ -2,7 +2,7 @@
 
 A bilingual extension of **AURA Care Medicine**: optional care workload, rest and women's health context, descriptive personal patterns and source-labelled support. Existing measurement tools and reproducible evaluation remain available.
 
-**GitHub Pages edition, 2026-12-10. [Open in English](https://snivy1827.github.io/aura-care-womens-health/?lang=en#caregiver) · [繁體中文](https://snivy1827.github.io/aura-care-womens-health/?lang=zh#caregiver). No competition submission. Eligibility for a previously submitted project remains unconfirmed.**
+**GitHub Pages edition, 2026-12-10. [Open in English](https://snivy1827.github.io/aura-care-womens-health/?lang=en#caregiver) · [繁體中文](https://snivy1827.github.io/aura-care-womens-health/?lang=zh#caregiver). The [Devpost project](https://devpost.com/software/aura-care-women-s-health) is listed as submitted to InnovateHER Hackathon: Girls Who Code, verified on 2026-12-22. This updates submission status only; organizer eligibility and judging decisions remain separate.**
 
 [繁體中文](README.zh-TW.md) · [English quick start](docs/WOMENS-HEALTH-GUIDE.md) · [完整中文說明](docs/LOCAL-WOMEN-EDITION.zh-TW.md) · [Competition & language status](docs/COMPETITION-NOTES.md)
 
